@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="IMPRINT Japan: Frames of Culture — a 10-day Tokyo, Kyoto and Osaka visual storytelling small-group journey for young Chinese travelers.">
+<meta name="theme-color" content="#8f1736">
+<title>IMPRINT | JAPAN IN MOTION — Frames of Culture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#8f1736;--wine2:#b52a4d;--ink:#1c1b1b;--muted:#6b6668;--paper:#f7f2ec;--paper2:#efe5dc;--line:#d8ccc4;--white:#fff;--green:#314a42}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans','Noto Sans SC',sans-serif;font-size:16px;line-height:1.65}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+.container{width:min(1180px,92vw);margin:auto}
+.skip-link{position:fixed;left:1rem;top:-4rem;background:#000;color:#fff;padding:.7rem 1rem;z-index:9999}
+.skip-link:focus{top:1rem}
+.site-header{position:fixed;left:0;right:0;top:0;z-index:1000;background:rgba(247,242,236,.93);backdrop-filter:blur(12px);border-bottom:1px solid rgba(143,23,54,.12)}
+.navbar{min-height:74px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:10px;min-width:max-content}.brand-logo{width:116px;height:58px;object-fit:contain;object-position:center;background:transparent;filter:contrast(1.02)}.brand-copy{display:none}.footer .brand-logo{width:142px;height:70px}.logo-panel{display:flex;align-items:center;gap:18px;padding:12px 0 6px}.logo-panel img{width:150px;height:auto;object-fit:contain}.logo-panel span{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.brand-copy{display:flex;flex-direction:column;line-height:1.05}
+.brand-copy strong{font-family:Oswald,sans-serif;font-size:1.08rem;letter-spacing:.12em;color:var(--wine)}
+.brand-copy small{font-size:.54rem;letter-spacing:.13em;color:var(--muted);margin-top:4px}
+.nav-links{display:flex;align-items:center;gap:15px;margin-left:auto}
+.nav-links a{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#3f3a3c;padding:.4rem .15rem;white-space:nowrap}
+.nav-links a:hover{color:var(--wine)}
+.nav-cta{padding:.62rem .9rem!important;background:var(--wine);color:#fff!important}
+.lang-toggle{border:1px solid var(--wine);background:transparent;color:var(--wine);padding:.5rem .75rem;cursor:pointer;font-size:.74rem;font-weight:800;letter-spacing:.05em}
+.menu-toggle{display:none;margin-left:auto;background:transparent;border:0;padding:.4rem;cursor:pointer}
+.menu-toggle span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0}
+.hero{min-height:88vh;position:relative;display:flex;align-items:flex-end;overflow:hidden;background:var(--green)}
+.hero-bg{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(18,22,20,.72),rgba(18,22,20,.2)),url('https://images.unsplash.com/photo-1777026050794-a5e4ef7cd254?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=88&w=2400');background-size:cover;background-position:center}
+.hero-inner{position:relative;z-index:2;padding:150px 0 88px;color:#fff}
+.eyebrow,.overline,.section-kicker,.photo-label,.tour-meta,.guide-label,.hero-note{font-size:.7rem;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:10px}
+.eyebrow-line{width:38px;height:1px;background:#fff}
+.hero h1{margin:.55rem 0 .8rem;font-family:Oswald,sans-serif;font-size:clamp(3.6rem,7vw,6.5rem);line-height:.9;letter-spacing:-.02em;font-weight:600;max-width:840px}
+.hero h1 em{font-style:normal;color:#f4cbd5}
+.hero-text{max-width:590px;font-size:clamp(.95rem,1.4vw,1.15rem);color:rgba(255,255,255,.88);margin:0 0 1.35rem}
+.hero-actions{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.button{display:inline-flex;align-items:center;gap:12px;padding:.8rem 1.05rem;border:0;font-weight:800;letter-spacing:.07em;text-transform:uppercase;font-size:.7rem;cursor:pointer}
+.button-wine{background:var(--wine);color:#fff}
+.button-light{background:#fff;color:var(--ink)}
+.text-link{font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em}
+.hero-note{margin-top:3rem;display:flex;align-items:center;gap:9px;color:rgba(255,255,255,.77)}
+.pulse-dot{width:8px;height:8px;border-radius:50%;background:#f2b7c6;box-shadow:0 0 0 6px rgba(242,183,198,.15)}
+.hero-index{position:absolute;right:4vw;top:130px;color:rgba(255,255,255,.65);font-size:.72rem;letter-spacing:.12em;z-index:2}
+.scroll-cue{position:absolute;right:5vw;bottom:25px;color:rgba(255,255,255,.75);display:flex;align-items:center;gap:10px;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;z-index:2}
+.scroll-cue span:first-child{width:32px;height:1px;background:#fff}
+.section-pad{padding:84px 0}
+.intro-grid{display:grid;grid-template-columns:100px 1fr .92fr;gap:34px;align-items:start}
+.section-kicker{color:var(--wine);padding-top:5px}
+.intro-copy h2,.value-intro h2,.section-heading h2,.city-copy h2,.experience-copy h2,.faq-grid h2,.contact-copy h2{font-family:Oswald,sans-serif;font-weight:500;line-height:.98;letter-spacing:-.02em;margin:.3rem 0 1rem;font-size:clamp(2.2rem,4vw,4.2rem)}
+.intro-copy h2 em,.value-intro h2 em,.section-heading h2 em,.city-copy h2 em,.experience-copy h2 em,.faq-grid h2 em,.contact-copy h2 em{font-style:normal;color:var(--wine)}
+.overline{color:var(--wine);margin:0 0 .45rem}
+.body-copy{color:#4f4a4b;max-width:640px}
+.arrow-link{display:inline-flex;align-items:center;gap:9px;margin-top:1rem;font-size:.72rem;letter-spacing:.08em;font-weight:800;text-transform:uppercase;color:var(--wine)}
+.photo-frame{border:1px solid var(--line);padding:9px;background:#fff;position:relative}
+.photo-label{position:absolute;left:18px;bottom:18px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.intro-photo{height:430px}
+.value-section{background:#241e20;color:#fff}
+.value-grid{display:grid;grid-template-columns:.9fr 1.4fr;gap:48px;align-items:start}
+.value-intro .overline{color:#e7b8c4}
+.value-intro h2{font-size:clamp(2.5rem,4.2vw,4.5rem)}
+.value-intro p{color:rgba(255,255,255,.72)}
+.value-cards{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.16)}
+.value-card{padding:26px;background:#241e20;min-height:190px}
+.value-card>span{color:#eab8c6;font-family:Oswald,sans-serif;font-size:1.1rem}
+.value-card h3{font-family:Oswald,sans-serif;font-size:1.35rem;margin:.35rem 0 .4rem;font-weight:500}
+.value-card p{color:rgba(255,255,255,.68);font-size:.93rem;margin:0}
+.route{background:#efe6df}
+.section-heading{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:30px}
+.heading-aside{max-width:400px;color:var(--muted);font-size:.92rem}
+.route-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.city-card{background:#fff;border:1px solid var(--line);position:relative;overflow:hidden}
+.city-image{height:270px}
+.city-copy{padding:24px 22px 25px}
+.city-copy .city-num{font-family:Oswald,sans-serif;color:var(--wine);font-size:1.2rem}
+.city-copy h3{font-family:Oswald,sans-serif;font-size:2rem;margin:.25rem 0 .35rem;font-weight:500}
+.city-copy p{margin:0;color:var(--muted);font-size:.9rem}
+.route-bar{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:center;padding:16px 22px;background:var(--wine);color:#fff;margin-top:14px}
+.route-bar span{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;font-weight:800;text-align:center}
+.route-dot{width:6px;height:6px;background:#f4cbd5;border-radius:50%}
+.campaign{background:#fff7f4;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
+.campaign strong{font-family:Oswald,sans-serif;font-size:1.35rem;letter-spacing:.02em;color:var(--wine);display:block}
+.campaign p{margin:.45rem 0 0;color:var(--muted);max-width:900px}
+.experience-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center}
+.experience-image{height:520px}
+.experience-copy h2{font-size:clamp(2.5rem,4.5vw,4.6rem)}
+.experience-list>div{display:grid;grid-template-columns:42px 1fr;gap:15px;padding:17px 0;border-top:1px solid var(--line)}
+.experience-list span{font-family:Oswald,sans-serif;color:var(--wine);font-size:1.05rem}
+.experience-list h3{font-family:Oswald,sans-serif;font-size:1.2rem;font-weight:500;margin:0 0 .25rem}
+.experience-list p{margin:0;color:var(--muted);font-size:.9rem}
+.itinerary{background:#242022;color:#fff}
+.itinerary .overline{color:#e8b9c6}
+.itinerary .heading-aside{color:rgba(255,255,255,.68)}
+.itinerary-table{width:100%;border-collapse:collapse}
+.itinerary-table th,.itinerary-table td{padding:14px 10px;border-bottom:1px solid rgba(255,255,255,.12);text-align:left;vertical-align:top}
+.itinerary-table th{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#e8b9c6}
+.itinerary-table td{font-size:.88rem;color:rgba(255,255,255,.86)}
+.itinerary-table td:first-child{font-family:Oswald,sans-serif;color:#fff;width:70px}
+.gallery-grid{display:grid;grid-template-columns:1.4fr .9fr .9fr;grid-auto-rows:240px;gap:10px}
+.gallery-item{border:0;padding:0;background:none;position:relative;overflow:hidden;cursor:pointer}
+.gallery-item img{transition:transform .45s ease,filter .45s ease}
+.gallery-item:hover img{transform:scale(1.04);filter:saturate(1.06)}
+.gallery-wide{grid-row:span 2}
+.gallery-overlay{position:absolute;inset:auto 0 0;padding:45px 16px 16px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;text-align:left}
+.gallery-overlay strong{font-family:Oswald,sans-serif;font-size:1.35rem;font-weight:500;display:block}
+.gallery-overlay small{font-size:.63rem;letter-spacing:.12em}
+.gallery-credit{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:18px;font-size:.76rem;color:var(--muted)}
+.gallery-credit a{color:var(--wine);font-weight:800;letter-spacing:.08em}
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.guide-grid article{padding:25px;background:#fff;border:1px solid var(--line)}
+.guide-icon{font-size:1.3rem;color:var(--wine)}
+.guide-grid h3{font-family:Oswald,sans-serif;font-size:1.45rem;font-weight:500;margin:.3rem 0}
+.guide-grid p:last-child{margin:0;color:var(--muted);font-size:.9rem}
+.faq{background:#efe6df}
+.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px}
+.faq-list details{border-top:1px solid var(--line);padding:14px 0}
+.faq-list summary{cursor:pointer;font-family:Oswald,sans-serif;font-size:1.15rem;font-weight:500}
+.faq-list p{color:var(--muted);max-width:760px}
+.contact{background:var(--wine);color:#fff}
+.contact .overline{color:#f1c6d0}
+.contact-copy h2 em{color:#ffd8e1}
+.contact-copy p{color:rgba(255,255,255,.74);max-width:560px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.contact-form{background:#fff;color:var(--ink);padding:28px}
+.form-row{margin-bottom:14px}
+.form-row label{display:block;font-size:.66rem;letter-spacing:.1em;font-weight:800;text-transform:uppercase;color:var(--wine);margin-bottom:6px}
+.form-row input,.form-row select,.form-row textarea{width:100%;border:1px solid var(--line);padding:10px 11px;background:#fff;outline:none}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{border-color:var(--wine)}
+.form-submit{width:100%;justify-content:space-between}
+.form-hint,.form-status{font-size:.75rem;color:var(--muted)}
+.footer{background:#1e191b;color:#fff;padding:28px 0}
+.footer-main{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.footer .brand-copy small{color:rgba(255,255,255,.55)}
+.footer .brand-copy strong{color:#fff}
+.footer-main>p{margin:0;color:rgba(255,255,255,.62);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase}
+.back-top{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#f0bac6}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.12);margin-top:18px;padding-top:14px;font-size:.72rem;color:rgba(255,255,255,.45)}
+.lightbox{position:fixed;inset:0;background:rgba(11,8,9,.88);display:none;align-items:center;justify-content:center;z-index:1200;padding:30px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(1100px,92vw);max-height:88vh;object-fit:contain}
+.lightbox-close{position:absolute;right:24px;top:18px;background:transparent;color:#fff;border:0;font-size:2rem;cursor:pointer}
+[data-lang="zh"] .only-en{display:none!important} 
+[data-lang="en"] .only-zh{display:none!important}
+.lang-zh{display:none}
+[data-lang="zh"] .lang-en{display:none}
+[data-lang="zh"] .lang-zh{display:inline}
+/* language/font repair: English navigation and headings are intentionally reduced for magazine proportions */
+[data-lang="en"] .nav-links a{font-size:.68rem}
+[data-lang="en"] .hero h1{font-size:clamp(3.2rem,6vw,5.7rem)}
+[data-lang="en"] .intro-copy h2,[data-lang="en"] .value-intro h2,[data-lang="en"] .section-heading h2,[data-lang="en"] .city-copy h2,[data-lang="en"] .experience-copy h2,[data-lang="en"] .faq-grid h2,[data-lang="en"] .contact-copy h2{font-size:clamp(2.15rem,3.8vw,4rem)}
+[data-lang="zh"] body{font-family:'Noto Sans SC','DM Sans',sans-serif}
+[data-lang="zh"] .hero h1{font-family:'Noto Sans SC',sans-serif;font-size:clamp(2.65rem,5.2vw,5rem);line-height:1.04;font-weight:900}
+[data-lang="zh"] .hero h1 em{font-style:normal}
+[data-lang="zh"] .intro-copy h2,[data-lang="zh"] .value-intro h2,[data-lang="zh"] .section-heading h2,[data-lang="zh"] .city-copy h2,[data-lang="zh"] .experience-copy h2,[data-lang="zh"] .faq-grid h2,[data-lang="zh"] .contact-copy h2{font-family:'Noto Sans SC',sans-serif;line-height:1.1;font-size:clamp(2rem,3.5vw,3.5rem);font-weight:900}
+[data-lang="zh"] .nav-links a{font-size:.72rem;letter-spacing:.03em}
+@media (max-width:980px){.nav-links{position:absolute;left:0;right:0;top:74px;display:none;flex-direction:column;align-items:stretch;background:rgba(247,242,236,.98);padding:14px 4vw 22px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-links a{padding:.55rem 0}.menu-toggle{display:block}.lang-toggle{margin-left:0}.intro-grid,.value-grid,.experience-grid,.contact-grid,.faq-grid{grid-template-columns:1fr}.intro-grid{gap:20px}.section-kicker{padding-top:0}.route-grid,.guide-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:220px}.gallery-wide{grid-row:span 2}.route-bar{grid-template-columns:1fr auto 1fr auto 1fr}.hero{min-height:78vh}.hero-index,.scroll-cue{display:none}.intro-photo,.experience-image{height:380px}}
+@media (max-width:650px){body{font-size:15px}.navbar{min-height:68px}.hero-inner{padding:126px 0 70px}.hero h1{font-size:clamp(2.7rem,12vw,4.2rem)}.route-bar{grid-template-columns:1fr;gap:4px}.route-dot{display:none}.gallery-grid{grid-template-columns:1fr;grid-auto-rows:260px}.gallery-wide{grid-row:span 1}.gallery-credit,.footer-main,.footer-bottom{flex-direction:column;align-items:flex-start}.value-cards{grid-template-columns:1fr}.itinerary-table{display:block;overflow:auto;white-space:nowrap}.section-pad{padding:66px 0}}
+
+/* ===== V3 PRODUCT EXPERIENCE LAYER ===== */
+.product-strip{background:var(--green);color:#fff;padding:22px 0;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
+.product-strip-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:0}
+.product-stat{padding:0 18px;border-right:1px solid rgba(255,255,255,.16)}
+.product-stat:first-child{padding-left:0}.product-stat:last-child{border-right:0}
+.product-stat strong{display:block;font-family:Oswald,sans-serif;font-size:1.45rem;letter-spacing:.04em;color:#fff}
+.product-stat span{display:block;font-size:.68rem;letter-spacing:.11em;text-transform:uppercase;color:rgba(255,255,255,.63);margin-top:3px}
+.value-cards .value-card em{font-style:normal;color:var(--wine)}
+.snapshot{background:#fff}
+.snapshot-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.snapshot-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.snapshot-point{padding:18px;border:1px solid var(--line);background:rgba(255,255,255,.5)}
+.snapshot-point strong{display:block;font-family:Oswald,sans-serif;color:var(--wine);font-size:1.05rem;letter-spacing:.05em}
+.snapshot-point p{margin:7px 0 0;color:var(--muted);font-size:.9rem}
+.price-box{background:var(--green);color:#fff;padding:28px;position:relative;overflow:hidden}
+.price-box:after{content:'22,800';position:absolute;right:-6px;bottom:-26px;font-family:Oswald,sans-serif;font-size:8rem;line-height:1;color:rgba(255,255,255,.045)}
+.price-label{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#e8b9c6}
+.price-main{font-family:Oswald,sans-serif;font-size:3rem;line-height:1;color:#fff;margin:8px 0}
+.price-sub{font-size:.82rem;color:rgba(255,255,255,.72)}
+.price-box hr{border:0;border-top:1px solid rgba(255,255,255,.16);margin:22px 0}
+.price-box ul{padding-left:18px;margin:0;color:rgba(255,255,255,.82);font-size:.88rem}
+.experience-system{background:var(--paper2)}
+.flow-row{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:26px}
+.flow-step{padding:22px 16px;border-top:2px solid var(--wine);position:relative}
+.flow-step:not(:last-child):after{content:'→';position:absolute;right:-10px;top:18px;color:var(--wine);font-weight:800;background:var(--paper2);padding:0 4px}
+.flow-step strong{display:block;font-family:Oswald,sans-serif;color:var(--wine);font-size:1.15rem}
+.flow-step span{display:block;margin-top:7px;font-size:.8rem;color:var(--muted)}
+.passport{background:#fff}
+.passport-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center}
+.passport-card{background:var(--green);color:#fff;padding:30px;transform:none;box-shadow:0 18px 50px rgba(0,0,0,.12)}
+.passport-card .passport-title{font-family:Oswald,sans-serif;font-size:2.1rem;letter-spacing:.05em;color:#fff}
+.passport-card .passport-cn{font-size:1.05rem;color:#e8b9c6;margin-top:4px}
+.frame-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:24px}
+.frame-grid span{display:flex;align-items:center;justify-content:center;aspect-ratio:1;font-family:Oswald,sans-serif;font-size:.8rem;background:#fff;color:var(--green);border:1px solid rgba(255,255,255,.25)}
+.frame-grid span:nth-child(odd){background:#e9ddd4}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.check-item{padding:13px 15px;border-left:3px solid var(--wine);background:var(--paper);font-size:.85rem}
+.check-item strong{display:block;color:var(--ink)}
+.booking{background:var(--green);color:#fff}
+.booking .overline,.booking .heading-aside{color:#e8b9c6}
+.booking-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
+.booking-steps{display:grid;gap:12px}
+.booking-step{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.booking-step b{font-family:Oswald,sans-serif;color:#e8b9c6;font-size:1.25rem}
+.booking-step strong{display:block;color:#fff}
+.booking-step p{margin:4px 0 0;color:rgba(255,255,255,.66);font-size:.82rem}
+.channel-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:22px}
+.channel-card h3{font-family:Oswald,sans-serif;color:#fff;letter-spacing:.04em;margin-top:0}
+.channel-badges{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}
+.channel-badge{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(255,255,255,.18);padding:5px 8px;color:#fff}
+.inclusions{background:#fff}
+.inclusion-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.inclusion-card{padding:24px;border:1px solid var(--line)}
+.inclusion-card h3{font-family:Oswald,sans-serif;color:var(--wine);letter-spacing:.04em}
+.inclusion-card ul{margin:0;padding-left:18px;color:var(--muted);font-size:.88rem}
+.inclusion-card.excluded{background:#faf6f2}
+.recovery{background:var(--paper2)}
+.recovery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.recovery-card{padding:22px;border-top:2px solid var(--wine);background:#fff}
+.recovery-card strong{font-family:Oswald,sans-serif;color:var(--wine);font-size:1rem;letter-spacing:.04em}
+.recovery-card p{margin-bottom:0;color:var(--muted);font-size:.86rem}
+.source-note{font-size:.72rem;color:var(--muted);margin-top:18px;line-height:1.55}
+[data-lang="en"] .nav-links a{font-size:.66rem;letter-spacing:.045em}
+[data-lang="en"] .hero h1{font-size:clamp(3.4rem,7.4vw,6.3rem);line-height:.92}
+[data-lang="en"] .section-heading h2,[data-lang="en"] .intro-copy h2,[data-lang="en"] .value-intro h2{font-size:clamp(2rem,3.7vw,3.55rem);line-height:.98}
+[data-lang="zh"] .hero h1{font-size:clamp(3.1rem,8vw,6rem)}
+@media(max-width:980px){.product-strip-grid{grid-template-columns:repeat(3,1fr);row-gap:16px}.product-stat:nth-child(3n){border-right:0}.snapshot-grid,.passport-grid,.booking-grid,.inclusion-grid{grid-template-columns:1fr}.flow-row{grid-template-columns:1fr}.flow-step:after{display:none}.recovery-grid{grid-template-columns:1fr}.frame-grid{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:650px){.product-strip-grid{grid-template-columns:1fr 1fr}.product-stat{border-right:0}.snapshot-points,.checklist{grid-template-columns:1fr}.price-main{font-size:2.6rem}.frame-grid{grid-template-columns:repeat(5,1fr)}[data-lang="en"] .hero h1{font-size:clamp(2.8rem,12vw,4.3rem)}[data-lang="en"] .section-heading h2,[data-lang="en"] .intro-copy h2,[data-lang="en"] .value-intro h2{font-size:clamp(1.95rem,9vw,3rem)}}
+.hero-logo{margin:0 0 18px}.hero-logo img{width:176px;height:auto;display:block;filter:brightness(0) invert(1);opacity:.96}.city-image,.intro-photo,.experience-image{background:#ddd}.gallery-item img,.city-image img,.intro-photo img,.experience-image img{image-rendering:auto;transform:translateZ(0)}.photo-credit{font-size:.66rem;line-height:1.5;color:var(--muted);margin-top:10px}.photo-credit a{color:var(--wine);font-weight:700}.hero h1{font-size:clamp(3.15rem,6vw,5.6rem)}@media(max-width:760px){.brand-logo{width:92px;height:46px}.hero-logo img{width:132px}.hero h1{font-size:clamp(2.8rem,12vw,4.5rem)}}
+/* V5 layout refinements: aligned text/photo baselines and richer itinerary/gallery */
+.intro-grid{grid-template-columns:92px 1fr 1fr;align-items:stretch;gap:34px}
+.intro-copy{display:flex;flex-direction:column;justify-content:center;min-height:500px}
+.intro-photo{height:500px}
+.intro-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
+.snapshot-grid{align-items:stretch}
+.snapshot-grid>div:first-child{display:flex;flex-direction:column;justify-content:center}
+.price-box{height:100%;box-sizing:border-box}
+.itinerary{background:#242022;padding-bottom:90px}
+.itinerary-visuals{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;gap:12px;margin-top:28px}
+.itinerary-visual-card{position:relative;min-height:210px;overflow:hidden;border:1px solid rgba(255,255,255,.1);background:#181518}
+.itinerary-visual-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease,filter .45s ease}
+.itinerary-visual-card:hover img{transform:scale(1.04);filter:saturate(1.08)}
+.itinerary-visual-card.tall{min-height:330px;grid-row:span 2}
+.itinerary-visual-card .visual-caption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.82));color:#fff}
+.itinerary-visual-card strong{display:block;font-family:Oswald,sans-serif;font-size:1.1rem;font-weight:500;letter-spacing:.03em}
+.itinerary-visual-card small{display:block;font-size:.62rem;letter-spacing:.13em;color:#e8b9c6;margin-top:4px}
+.itinerary-note{margin-top:14px;color:rgba(255,255,255,.62);font-size:.76rem}
+.gallery-grid{grid-template-columns:1.35fr .85fr .85fr;grid-template-rows:240px 240px 240px;grid-auto-rows:240px;gap:12px}
+.gallery-wide{grid-row:span 2}
+.gallery-tall{grid-row:span 3}
+.gallery-item:nth-child(5){grid-column:1 / span 2}
+.gallery-item:nth-child(6){grid-column:3}
+.gallery-item:nth-child(7){grid-column:1}
+.gallery-item:nth-child(8){grid-column:2 / span 2}
+.gallery-item img{width:100%;height:100%;object-fit:cover}
+.gallery-empty-fill{display:block;position:relative;overflow:hidden;min-height:240px}
+.gallery-empty-fill img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:980px){.intro-grid{grid-template-columns:1fr}.intro-copy{min-height:auto}.intro-photo{height:420px}.itinerary-visuals{grid-template-columns:1fr 1fr}.itinerary-visual-card.tall{min-height:260px;grid-row:span 1}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px 220px;grid-auto-rows:220px}.gallery-item:nth-child(5),.gallery-item:nth-child(6),.gallery-item:nth-child(7),.gallery-item:nth-child(8){grid-column:auto}}
+@media(max-width:650px){.intro-photo{height:360px}.itinerary-visuals{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:260px}.gallery-wide,.gallery-tall{grid-row:span 1}.gallery-item:nth-child(5),.gallery-item:nth-child(6),.gallery-item:nth-child(7),.gallery-item:nth-child(8){grid-column:auto}}
+
+/* V6 refinements: strict baseline alignment + scrollable day-by-day journey + no-repeat visual library */
+.intro-grid{grid-template-columns:92px minmax(0,1.05fr) minmax(0,1fr);align-items:stretch;gap:34px}
+.intro-copy{display:flex;flex-direction:column;justify-content:flex-end;min-height:560px;padding-bottom:0}
+.intro-copy .arrow-link{margin-top:26px}
+.intro-photo{height:560px;align-self:stretch}
+.intro-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
+.intro-photo .photo-label{bottom:14px}
+.itinerary{background:#242022;padding-bottom:96px}
+.journey-scroll{display:flex;flex-direction:column;gap:18px;margin-top:34px}
+.day-card{display:grid;grid-template-columns:88px 1.05fr 1.25fr;gap:20px;align-items:stretch;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}
+.day-num{font-family:Oswald,sans-serif;font-size:2.5rem;line-height:1;color:#fff;letter-spacing:.04em}
+.day-city{font-size:.72rem;letter-spacing:.14em;color:#e8b9c6;text-transform:uppercase;margin-top:8px}
+.day-media{min-height:260px;overflow:hidden;background:#171417;border:1px solid rgba(255,255,255,.12)}
+.day-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.day-card:hover .day-media img{transform:scale(1.03)}
+.day-content{display:flex;flex-direction:column;justify-content:center}
+.day-title{font-family:Oswald,sans-serif;font-size:1.55rem;font-weight:500;color:#fff;margin:0 0 8px}
+.day-subtitle{font-size:.72rem;letter-spacing:.12em;color:#e8b9c6;text-transform:uppercase;margin-bottom:14px}
+.day-copy{font-size:.9rem;line-height:1.75;color:rgba(255,255,255,.82);margin:0}
+.day-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.day-meta-box{border:1px solid rgba(255,255,255,.12);padding:10px 12px;background:rgba(255,255,255,.025)}
+.day-meta-box strong{display:block;font-size:.62rem;letter-spacing:.12em;color:#e8b9c6;text-transform:uppercase;margin-bottom:5px}
+.day-meta-box span{display:block;font-size:.8rem;color:rgba(255,255,255,.84);line-height:1.5}
+.day-frame{margin-top:14px;font-size:.72rem;letter-spacing:.12em;color:#fff;opacity:.78}
+.journey-scroll-note{margin-top:20px;color:rgba(255,255,255,.54);font-size:.76rem}
+.gallery-grid{grid-template-columns:1.05fr .8fr .8fr 1.05fr;grid-auto-rows:210px;gap:12px}
+.gallery-item{min-height:210px}
+.gallery-item:nth-child(n){grid-column:auto;grid-row:auto}
+.gallery-item.gallery-tall{grid-row:span 2}
+.gallery-item.gallery-wide{grid-column:span 2}
+@media(max-width:980px){.intro-grid{grid-template-columns:1fr}.intro-copy{min-height:auto;padding-bottom:0}.intro-photo{height:420px}.day-card{grid-template-columns:68px 1fr;}.day-media{grid-column:2;min-height:280px}.day-content{grid-column:2}.gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:220px}.gallery-item.gallery-wide{grid-column:span 2}.gallery-item.gallery-tall{grid-row:span 2}}
+@media(max-width:650px){.intro-photo{height:360px}.day-card{grid-template-columns:1fr;gap:10px}.day-media,.day-content{grid-column:auto}.day-media{min-height:250px}.day-meta{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr;grid-auto-rows:280px}.gallery-item.gallery-wide,.gallery-item.gallery-tall{grid-column:auto;grid-row:auto}}
+
+/* === V7 VISUAL & LAYOUT REFINEMENTS === */
+.hero-logo{display:none!important}
+.site-header .brand{display:flex;align-items:center;padding:4px 0}
+.site-header .brand-logo{width:112px;height:54px;object-fit:contain;background:transparent!important;filter:contrast(1.06)}
+.footer .brand-logo{width:138px;height:66px;object-fit:contain;background:transparent!important;filter:brightness(0) invert(1);opacity:.92}
+
+/* Intro section: lower image height so top AND bottom align horizontally with the text column */
+.intro-grid{display:grid;grid-template-columns:92px minmax(0,1.08fr) minmax(0,.92fr);align-items:stretch;gap:34px}
+.intro-grid .section-kicker{align-self:start;padding-top:0;line-height:1.15}
+.intro-copy{display:flex;flex-direction:column;justify-content:space-between;min-height:0!important;padding:0!important}
+.intro-copy .overline{margin-top:0;line-height:1.15}
+.intro-copy h2{margin:.45rem 0 .85rem}
+.intro-copy .body-copy{margin:0}
+.intro-copy .arrow-link{margin-top:20px;margin-bottom:0;line-height:1.15}
+.intro-photo{position:relative;height:auto!important;min-height:0!important;align-self:stretch;padding:8px}
+.intro-photo img{position:absolute;inset:8px;width:calc(100% - 16px)!important;height:calc(100% - 16px)!important;object-fit:cover;object-position:center}
+.intro-photo .photo-label{left:18px;bottom:16px}
+@media(max-width:980px){
+  .intro-grid{grid-template-columns:1fr}
+  .intro-photo{height:360px!important}
+  .intro-photo img{position:static;width:100%!important;height:100%!important}
+}
+@media(max-width:650px){
+  .intro-photo{height:300px!important}
+}
+
+
+/* === V8 FIX: Strict Bilingual Mutual Exclusion (fixes duplicate hotel name in EN mode) === */
+[data-lang="en"] .lang-zh { display: none !important; }
+[data-lang="zh"] .lang-en { display: none !important; }
+
+/* === V8 FEATURE: Interactive 10-Day Itinerary Cards & Detail Modal === */
+.day-card {
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+  padding: 18px 14px;
+  border-radius: 4px;
+}
+.day-card:hover {
+  background: rgba(255, 255, 255, 0.045);
+}
+.day-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+.day-card-footer .day-frame {
+  margin-top: 0;
+}
+.day-detail-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(143, 23, 54, 0.88);
+  color: #fff;
+  border: 1px solid rgba(232, 185, 198, 0.35);
+  padding: 6px 12px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.day-card:hover .day-detail-btn {
+  background: var(--wine2);
+}
+
+.day-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  background: rgba(16, 13, 14, 0.82);
+  backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+.day-modal-backdrop.open {
+  display: flex;
+}
+.day-modal-dialog {
+  width: min(980px, 95vw);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.45);
+  position: relative;
+}
+.day-modal-header {
+  background: var(--green);
+  color: #fff;
+  padding: 24px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.day-modal-kicker {
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e8b9c6;
+  font-weight: 800;
+}
+.day-modal-title {
+  font-family: Oswald, 'Noto Sans SC', sans-serif;
+  font-size: clamp(1.55rem, 3vw, 2.2rem);
+  margin: 4px 0 2px;
+  line-height: 1.1;
+}
+.day-modal-mission {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.78);
+  letter-spacing: 0.06em;
+}
+.day-modal-close {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.day-modal-close:hover {
+  background: var(--wine);
+}
+.day-modal-body {
+  padding: 26px 28px 30px;
+  display: grid;
+  gap: 26px;
+}
+.modal-block {
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 20px;
+}
+.modal-block-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.modal-block-head h4 {
+  margin: 0;
+  font-family: Oswald, 'Noto Sans SC', sans-serif;
+  font-size: 1.2rem;
+  color: var(--wine);
+  letter-spacing: 0.04em;
+}
+.modal-block-head span {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  font-weight: 700;
+}
+.modal-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.modal-media-card {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.modal-media-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.modal-media-info {
+  padding: 13px 15px;
+}
+.modal-tag {
+  display: inline-block;
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--wine);
+  background: rgba(143, 23, 54, 0.08);
+  padding: 2px 7px;
+  margin-bottom: 6px;
+}
+.modal-media-info strong {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.modal-media-info p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.day-modal-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 28px;
+  background: var(--paper2);
+  border-top: 1px solid var(--line);
+}
+.day-modal-nav button {
+  background: #fff;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  padding: 8px 14px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.day-modal-nav button:hover:not(:disabled) {
+  background: var(--wine);
+  color: #fff;
+  border-color: var(--wine);
+}
+.day-modal-nav button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+@media (max-width: 720px) {
+  .modal-two-col { grid-template-columns: 1fr; }
+  .day-modal-header, .day-modal-body, .day-modal-nav { padding-left: 18px; padding-right: 18px; }
+}
+
+.modal-media-card img{background:#eee;}
+.modal-block.compact-note{padding:12px 16px;background:var(--paper2);}
+.modal-two-col.single-card{grid-template-columns:1fr}.modal-media-card img{display:block;width:100%;height:280px;object-fit:cover}.modal-media-card.single-feature img{height:320px}</style>
+</head>
+<body>
+<a class="skip-link" href="#main"><span class="lang-en">Skip to content</span><span class="lang-zh">跳转到主要内容</span></a>
+<header class="site-header" id="top">
+<nav class="navbar container" aria-label="Main navigation">
+<a class="brand" href="#home" aria-label="IMPRINT home"><img class="brand-logo" src="assets/imprint-logo.png" alt="IMPRINT logo"></a>
+<button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+<div class="nav-links" id="navLinks">
+<a href="#snapshot"><span class="lang-en">The Product</span><span class="lang-zh">产品信息</span></a>
+<a href="#route"><span class="lang-en">Route</span><span class="lang-zh">路线</span></a>
+<a href="#experience-system"><span class="lang-en">Experience</span><span class="lang-zh">体验系统</span></a>
+<a href="#itinerary"><span class="lang-en">10 Days</span><span class="lang-zh">10天行程</span></a>
+<a href="#passport"><span class="lang-en">Visual Story</span><span class="lang-zh">视觉故事</span></a>
+<a href="#booking"><span class="lang-en">Book</span><span class="lang-zh">预订</span></a>
+<a class="nav-cta" href="#contact"><span class="lang-en">Plan your trip</span><span class="lang-zh">开始计划</span></a>
+</div>
+<button class="lang-toggle" id="langToggle" type="button">中文</button>
+</nav></header>
+<main id="main">
+<section class="hero" id="home"><div class="hero-bg"></div><div class="container hero-inner">
+<p class="eyebrow"><span class="eyebrow-line"></span><span class="lang-en">JAPAN · TOKYO / KYOTO / OSAKA</span><span class="lang-zh">日本 · 东京 / 京都 / 大阪</span></p>
+<p class="overline hero-package"><span class="lang-en">IMPRINT JAPAN: FRAMES OF CULTURE</span><span class="lang-zh">IMPRINT JAPAN · 帧见风物</span></p>
+<h1><span class="lang-en">FRAME<br><em>JAPAN IN MOTION.</em></span><span class="lang-zh">定格日本<br><em>让旅程有故事。</em></span></h1>
+<p class="hero-text"><span class="lang-en">A 10-day, 9-night visual storytelling journey for Chinese young professionals — Tokyo in, Osaka out, no backtracking.</span><span class="lang-zh">为中国年轻都市旅行者设计的10天9夜视觉叙事小团：东京进、大阪出，不走回头路。</span></p>
+<div class="hero-actions"><a class="button button-wine" href="#itinerary"><span class="lang-en">Explore the journey</span><span class="lang-zh">探索10天旅程</span><span>↗</span></a><a class="text-link" href="#route"><span class="lang-en">See the three-city route ↓</span><span class="lang-zh">查看三城路线 ↓</span></a></div>
+<div class="hero-note"><span class="pulse-dot"></span><span class="lang-en">OBSERVE · LEARN · TASTE · CAPTURE · CURATE</span><span class="lang-zh">观察 · 学习 · 品味 · 定格 · 策展</span></div>
+</div><div class="hero-index" aria-hidden="true">35° 41' N / 139° 41' E</div><a class="scroll-cue" href="#intro"><span></span><span class="lang-en">SCROLL TO EXPLORE</span><span class="lang-zh">向下探索</span></a></section>
+
+<section class="intro section-pad" id="intro"><div class="container intro-grid"><div class="section-kicker"><span>01 /</span><span class="lang-en">THE IDEA</span><span class="lang-zh">产品概念</span></div><div class="intro-copy"><p class="overline"><span class="lang-en">NOT JUST A CHECKLIST</span><span class="lang-zh">不只是打卡</span></p><h2><span class="lang-en">A familiar Japan,<br><em>seen in a new rhythm.</em></span><span class="lang-zh">熟悉的日本，<br><em>用新的节奏重新发现。</em></span></h2><p class="body-copy"><span class="lang-en">Japan already fits Chinese outbound preferences across food, culture, nature and urban experiences. IMPRINT turns those ingredients into one visual storytelling journey: a small cohort, mentor-led creative tasks, local culture, and a final 10-frame personal portfolio.</span><span class="lang-zh">日本在美食、文化、自然与城市体验方面都与中国出境市场高度契合。IMPRINT不是继续堆叠景点，而是把这些体验重新编排成一段完整的视觉叙事旅程：小团同行、导师带领、创作任务、在地体验，最后形成属于自己的10帧作品。</span></p><a class="arrow-link" href="#value"><span class="lang-en">WHY JAPAN IN MOTION</span><span class="lang-zh">为什么是 JAPAN IN MOTION</span><span>↗</span></a></div><div class="intro-photo photo-frame"><img src="https://images.unsplash.com/photo-1777026050794-a5e4ef7cd254?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=88&w=2400" alt="Mount Fuji and Tokyo urban landscape" loading="lazy"><span class="photo-label"><span class="lang-en">THE VISUAL STARTING POINT</span><span class="lang-zh">视觉旅程的起点</span></span></div></div></section>
+
+<section class="product-strip"><div class="container product-strip-grid">
+<div class="product-stat"><strong>10D / 9N</strong><span>Open-jaw journey</span></div>
+<div class="product-stat"><strong>8–12</strong><span>Guests / cohort</span></div>
+<div class="product-stat"><strong>¥22,800</strong><span>Land-only / twin-share</span></div>
+<div class="product-stat"><strong>10</strong><span>Visual story frames</span></div>
+<div class="product-stat"><strong>2</strong><span>Creative workshops</span></div>
+<div class="product-stat"><strong>3</strong><span>Core cities</span></div>
+</div></section>
+
+<section class="snapshot section-pad" id="snapshot"><div class="container snapshot-grid"><div><p class="overline"><span class="lang-en">THE PRODUCT IN 30 SECONDS</span><span class="lang-zh">30秒看懂产品</span></p><h2><span class="lang-en">Not a package tour.<br><em>A creative travel product.</em></span><span class="lang-zh">不是普通跟团游。<br><em>而是一种创作型旅行产品。</em></span></h2><p class="body-copy"><span class="lang-en">IMPRINT Japan: Frames of Culture turns a three-city route into a structured creative journey. Guests move through Tokyo, Kyoto and Osaka while learning visual storytelling, tasting local culture and building a ten-frame “My Japan Visual Story”.</span><span class="lang-zh">“印记日本 · 帧见风物”把三城路线转化为完整的创作型旅程。游客在东京、京都、大阪之间移动，同时学习视觉叙事、参与在地文化体验，并最终完成属于自己的10帧《我的日本风物志》。</span></p><div class="snapshot-points"><div class="snapshot-point"><strong><span class="lang-en">WHO</span><span class="lang-zh">适合谁</span></strong><p><span class="lang-en">Chinese urban young professionals and creative travelers, 24–35.</span><span class="lang-zh">24–35岁的中国都市年轻职场人和创意型旅行者。</span></p></div><div class="snapshot-point"><strong><span class="lang-en">HOW MANY</span><span class="lang-zh">人数</span></strong><p><span class="lang-en">8–12 guests, with a minimum pilot cohort of 8.</span><span class="lang-zh">8–12人小团，试运营最低8人成团。</span></p></div><div class="snapshot-point"><strong><span class="lang-en">ROUTE</span><span class="lang-zh">路线</span></strong><p><span class="lang-en">Tokyo in → Shinkansen → Kyoto → Osaka out.</span><span class="lang-zh">东京进 → 新干线 → 京都 → 大阪出。</span></p></div><div class="snapshot-point"><strong><span class="lang-en">OUTPUT</span><span class="lang-zh">最终成果</span></strong><p><span class="lang-en">Ten curated frames + digital portfolio + printed zine.</span><span class="lang-zh">10帧精选作品 + 数字作品集 + 纸质小册子。</span></p></div></div></div><div class="price-box"><div class="price-label"><span class="lang-en">STANDARD PRICE</span><span class="lang-zh">标准价格</span></div><div class="price-main">¥22,800</div><div class="price-sub"><span class="lang-en">per traveler · land-only · twin-share</span><span class="lang-zh">每位旅客 · 仅陆地费用 · 双人入住</span></div><hr><div class="price-label"><span class="lang-en">EARLY-BIRD</span><span class="lang-zh">早鸟价格</span></div><div style="font-family:Oswald,sans-serif;font-size:2rem;margin-top:5px">¥21,600</div><div class="price-sub"><span class="lang-en">Save ¥1,200 when booked ≥ 90 days ahead via WeChat Mini-Program.</span><span class="lang-zh">通过微信小程序提前≥90天预订，立减¥1,200。</span></div><hr><ul><li><span class="lang-en">9 nights accommodation</span><span class="lang-zh">9晚住宿</span></li><li><span class="lang-en">Shinkansen / JR / transfers / luggage forwarding</span><span class="lang-zh">新干线 / JR / 接送 / 行李转运</span></li><li><span class="lang-en">All listed workshops and guides</span><span class="lang-zh">所有列明工作坊与向导</span></li><li><span class="lang-en">Mandarin visual mentor + portfolio</span><span class="lang-zh">中文视觉导师 + 作品集</span></li></ul></div></div></section>
+
+<section class="value-section section-pad" id="value"><div class="container value-grid"><div class="value-intro"><p class="overline"><span class="lang-en">DESIGNED AROUND THE EXPERIENCE</span><span class="lang-zh">围绕体验设计</span></p><h2><span class="lang-en">MORE THAN A TOUR.<br><em>A STORY YOU LIVE.</em></span><span class="lang-zh">不只是一场旅行。<br><em>而是一段亲身经历的故事。</em></span></h2><p><span class="lang-en">For young Chinese travelers who value authenticity, personalization, digital convenience and shareable moments.</span><span class="lang-zh">面向重视真实感、个性化、数字便利与可分享体验的年轻中国出境游客。</span></p></div><div class="value-cards"><article class="value-card"><span>01</span><h3><span class="lang-en">Active by design</span><span class="lang-zh">轻运动式探索</span></h3><p><span class="lang-en">Cycling, walking and urban discovery keep the journey dynamic without turning it into an exhausting itinerary.</span><span class="lang-zh">骑行、步行与城市探索，让旅程保持活力，但不会变成高强度赶场。</span></p></article><article class="value-card"><span>02</span><h3><span class="lang-en">Cultural, not generic</span><span class="lang-zh">文化，而非模板</span></h3><p><span class="lang-en">Kyoto becomes a deeper cultural stage through tea, craft, walking and storytelling.</span><span class="lang-zh">通过茶、手作、漫步与故事表达，让京都成为更深入的文化体验段落。</span></p></article><article class="value-card"><span>03</span><h3><span class="lang-en">Food as a connector</span><span class="lang-zh">用美食连接城市</span></h3><p><span class="lang-en">Tokyo, Kyoto and Osaka each reveal place through different food cultures.</span><span class="lang-zh">东京、京都、大阪用完全不同的饮食文化，展现各自的城市性格。</span></p></article><article class="value-card"><span>04</span><h3><span class="lang-en">Built for sharing</span><span class="lang-zh">适合分享的旅程</span></h3><p><span class="lang-en">Every stage creates visual, emotional and personal moments that naturally become a travel story.</span><span class="lang-zh">每个阶段都留下视觉、情绪与个人记忆，让旅程自然形成属于自己的旅行故事。</span></p></article></div></div></section>
+
+<section class="route section-pad" id="route"><div class="container"><div class="section-heading"><div><p class="overline"><span class="lang-en">THREE CITIES / THREE ROLES</span><span class="lang-zh">三座城市 · 三种角色</span></p><h2><span class="lang-en">TOKYO. KYOTO.<br><em>OSAKA.</em></span><span class="lang-zh">东京。京都。<br><em>大阪。</em></span></h2></div><p class="heading-aside"><span class="lang-en">The route is designed as a progression: energy first, depth in the middle, social and culinary energy at the finish.</span><span class="lang-zh">路线不是简单拼接三个城市，而是形成“先进入状态 → 深入文化 → 以美食与城市活力收尾”的节奏。</span></p></div>
+<div class="route-grid">
+<article class="city-card"><div class="city-image"><img src="https://images.unsplash.com/photo-1748674600938-c1f5938037d9?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=88&w=2400" alt="Tokyo urban landscape"></div><div class="city-copy"><div class="city-num">01</div><h3><span class="lang-en">TOKYO / MOVE</span><span class="lang-zh">东京 / MOVE</span></h3><p><span class="lang-en">Creative neighborhoods, waterfront recreation, cycling and urban photography.</span><span class="lang-zh">创意街区、滨水休闲、骑行与城市摄影，让旅程从城市活力开始。</span></p></div></article>
+<article class="city-card"><div class="city-image"><img src="https://images.unsplash.com/photo-1782936629133-f87bd651a299?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=88&w=2400" alt="Kyoto cultural streets and bamboo landscape"></div><div class="city-copy"><div class="city-num">02</div><h3><span class="lang-en">KYOTO / DISCOVER</span><span class="lang-zh">京都 / DISCOVER</span></h3><p><span class="lang-en">Walking, tea, traditional craft, mindfulness and cultural storytelling.</span><span class="lang-zh">步行、茶文化、传统手作、慢生活与文化叙事，让旅程进入更深的层次。</span></p></div></article>
+<article class="city-card"><div class="city-image"><img src="https://images.unsplash.com/photo-1695985327020-bfd84be8a840?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=88&w=2400" alt="Osaka food street scene"></div><div class="city-copy"><div class="city-num">03</div><h3><span class="lang-en">OSAKA / SHARE</span><span class="lang-zh">大阪 / SHARE</span></h3><p><span class="lang-en">Dotonbori food discovery, Osaka Castle walks and optional live sport or culture.</span><span class="lang-zh">道顿堀美食、大阪城漫步，并可加入现场体育或文化体验。</span></p></div></article>
+</div><div class="route-bar"><span>Tokyo</span><div class="route-dot"></div><span>Shinkansen</span><div class="route-dot"></div><span>Kyoto → Osaka</span></div></div></section>
+
+<section class="campaign"><div class="container"><strong><span class="lang-en">DON’T JUST VISIT JAPAN. MOVE THROUGH IT.</span><span class="lang-zh">不要只是“到过”日本。真正走进它。</span></strong><p><span class="lang-en">Walk it. Ride it. Taste it. Tell your story.</span><span class="lang-zh">走进去。骑起来。吃进去。最后，讲出属于你的故事。</span></p></div></section>
+
+<section class="experience-system section-pad" id="experience-system"><div class="container"><div class="section-heading"><div><p class="overline"><span class="lang-en">THE EXPERIENCE ENGINE</span><span class="lang-zh">体验引擎</span></p><h2><span class="lang-en">OBSERVE → LEARN →<br><em>TASTE → CAPTURE → CURATE.</em></span><span class="lang-zh">观察 → 学习 →<br><em>品味 → 定格 → 策展。</em></span></h2></div><p class="heading-aside"><span class="lang-en">Every stage of the trip contributes to the final personal visual story.</span><span class="lang-zh">旅程中的每一个阶段，最终都服务于个人视觉故事的形成。</span></p></div><div class="flow-row"><div class="flow-step"><strong>01 / OBSERVE</strong><span><span class="lang-en">See the destination before trying to capture it.</span><span class="lang-zh">先理解地方，再按下快门。</span></span></div><div class="flow-step"><strong>02 / LEARN</strong><span><span class="lang-en">Photo & short-film guidance in Tokyo.</span><span class="lang-zh">东京完成摄影与短片导师课。</span></span></div><div class="flow-step"><strong>03 / TASTE</strong><span><span class="lang-en">Sushi, Uji tea, ryokan and Osaka street food.</span><span class="lang-zh">寿司、宇治茶、日式旅馆与大阪街头美食。</span></span></div><div class="flow-step"><strong>04 / CAPTURE</strong><span><span class="lang-en">Ten visual missions across three cities.</span><span class="lang-zh">三城完成10个视觉任务。</span></span></div><div class="flow-step"><strong>05 / CURATE</strong><span><span class="lang-en">Finish a digital portfolio and printed zine.</span><span class="lang-zh">完成数字作品集与纸质小册子。</span></span></div></div></div></section>
+
+<section class="experiences section-pad" id="experiences"><div class="container experience-grid"><div class="experience-image photo-frame"><img src="https://images.unsplash.com/photo-1684877217817-03df38f83895?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=88&w=2400" alt="Tokyo waterfront cycling and urban scenery"><span class="photo-label"><span class="lang-en">ACTIVE URBAN EXPLORATION</span><span class="lang-zh">城市轻运动探索</span></span></div><div class="experience-copy"><p class="overline"><span class="lang-en">THE EXPERIENCE MIX</span><span class="lang-zh">体验组合</span></p><h2><span class="lang-en">MAKE ROOM<br>FOR <em>YOUR STORY.</em></span><span class="lang-zh">为你的故事<br><em>留出空间。</em></span></h2><div class="experience-list"><div><span>01</span><section><h3><span class="lang-en">MOVE</span><span class="lang-zh">MOVE / 移动</span></h3><p><span class="lang-en">Cycling and walking turn the city itself into the experience.</span><span class="lang-zh">骑行与步行，让城市本身成为体验的一部分。</span></p></section></div><div><span>02</span><section><h3><span class="lang-en">DISCOVER</span><span class="lang-zh">DISCOVER / 发现</span></h3><p><span class="lang-en">Explore places through local culture, craftsmanship and food.</span><span class="lang-zh">通过文化、手作与美食，从“看景点”进入“理解地方”。</span></p></section></div><div><span>03</span><section><h3><span class="lang-en">CREATE</span><span class="lang-zh">CREATE / 创作</span></h3><p><span class="lang-en">Capture the trip through photography and personal travel storytelling.</span><span class="lang-zh">用摄影与旅行故事，把体验转化为自己的内容。</span></p></section></div><div><span>04</span><section><h3><span class="lang-en">SHARE</span><span class="lang-zh">SHARE / 分享</span></h3><p><span class="lang-en">Leave with a personal “Japan in Motion” story worth sharing.</span><span class="lang-zh">带着一段真正属于自己的“Japan in Motion”故事离开。</span></p></section></div></div></div></div></section>
+
+<section class="passport section-pad" id="passport"><div class="container passport-grid"><div class="passport-card"><div class="passport-title">MY JAPAN VISUAL STORY</div><div class="passport-cn">《我的日本风物志》</div><p style="margin:18px 0 0;color:rgba(255,255,255,.72)"><span class="lang-en">A personal 10-frame collection built across Tokyo, Kyoto and Osaka.</span><span class="lang-zh">横跨东京、京都、大阪的10帧个人旅行视觉作品。</span></p><div class="frame-grid"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span><span>09</span><span>10</span></div><p style="margin:20px 0 0;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#e8b9c6">IMPRINT · FRAMES OF CULTURE</p></div><div><p class="overline"><span class="lang-en">THE OUTPUT</span><span class="lang-zh">你会带走什么</span></p><h2><span class="lang-en">The trip does not end<br><em>when the flight lands.</em></span><span class="lang-zh">旅程不会在<br><em>飞机落地时结束。</em></span></h2><p class="body-copy"><span class="lang-en">Guests leave with more than memories: a finished ten-frame visual story, a digital portfolio and a printed zine mailed in China. With permission, selected guest-generated content can also become authentic social proof across Xiaohongshu, Douyin and Bilibili.</span><span class="lang-zh">游客带走的不只是回忆：还有一套完整的10帧视觉作品、数字作品集，以及回国后寄出的纸质小册子。经授权后，部分游客UGC还可以成为小红书、抖音和B站的真实内容资产。</span></p><div class="checklist"><div class="check-item"><strong>10-frame mission</strong><span class="lang-en">One visual task at each stage.</span><span class="lang-zh">每个阶段都有一个视觉任务。</span></div><div class="check-item"><strong>Visual mentor</strong><span class="lang-en">Mandarin support throughout workshops.</span><span class="lang-zh">全程中文视觉导师支持。</span></div><div class="check-item"><strong>Digital portfolio</strong><span class="lang-en">Curated files ready to share.</span><span class="lang-zh">整理好的数字作品集。</span></div><div class="check-item"><strong>Printed zine</strong><span class="lang-en">A physical keepsake mailed after the trip.</span><span class="lang-zh">旅后寄送纸质纪念小册子。</span></div></div></div></div></section>
+
+<section class="itinerary section-pad" id="itinerary">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <p class="overline"><span class="lang-en">THE 10-DAY JOURNEY</span><span class="lang-zh">10天完整旅程</span></p>
+        <h2><span class="lang-en">ONE ROUTE.<br><em>ONE STORY A DAY.</em></span><span class="lang-zh">一条路线。<br><em>每天一个故事。</em></span></h2>
+      </div>
+      <p class="heading-aside">
+        <span class="lang-en">Click any day card to explore a different daily cuisine theme, first-night hotel showcase, and a focused signature experience.</span>
+        <span class="lang-zh">点击任意一天卡片，查看当日不重复的日本美食、当日住宿（仅入住首日展示）与特色体验；连续住宿不会重复占用信息空间。</span>
+      </p>
+    </div>
+
+    <div class="journey-scroll">
+      <!-- DAY 01 -->
+      <article class="day-card" data-day="1" tabindex="0" role="button" aria-label="View Day 01 details">
+        <div><div class="day-num">01</div><div class="day-city">Tokyo</div></div>
+        <div class="day-media"><img src="https://www.japan-guide.com/g18/3053_01.jpg" alt="Tokyo Day 01" loading="lazy"></div>
+        <div class="day-content">
+          <h3 class="day-title"><span class="lang-en">DAY 01 · Tokyo</span><span class="lang-zh">第1天 · 东京</span></h3>
+          <div class="day-subtitle"><span class="lang-en">Arrival · Visual Passport Briefing · Shinjuku Wagyu Sukiyaki Welcome Dinner</span><span class="lang-zh">抵达 · Visual Passport 说明 · 新宿A5和牛寿喜烧欢迎晚宴</span></div>
+          <div class="day-copy"><span class="lang-en">Arrive in Tokyo, receive your physical Visual Passport kit, and gather in Shinjuku for an intimate A5 Wagyu sukiyaki welcome dinner and night neon walk.</span><span class="lang-zh">抵达东京领取专属《视觉护照》手账礼盒，傍晚于新宿享用A5黑毛和牛寿喜烧欢迎晚宴，开启霓虹街巷初探。</span></div>
+          <div class="day-meta">
+            <div class="day-meta-box"><strong><span class="lang-en">STAY</span><span class="lang-zh">酒店</span></strong><span class="lang-en">Hotel Gracery Shinjuku</span><span class="lang-zh">新宿格拉斯丽酒店 · Hotel Gracery Shinjuku</span></div>
+            <div class="day-meta-box"><strong><span class="lang-en">TASTE</span><span class="lang-zh">美食</span></strong><span class="lang-en">A5 Wagyu Sukiyaki Welcome Dinner</span><span class="lang-zh">A5黑毛和牛寿喜烧欢迎晚宴</span></div>
+          </div>
+          <div class="day-card-footer">
+            <div class="day-frame">FRAME 01 · 第1帧：霓虹抵达</div>
+            <span class="day-detail-btn"><span class="lang-en">Cuisine · Hotel · Craft ↗</span><span class="lang-zh">查看美食 · 酒店 · 体验 ↗</span></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 02 -->
+      <article class="day-card" data-day="2" tabindex="0" role="button" aria-label="View Day 02 details">
+        <div><div class="day-num">02</div><div class="day-city">Tokyo</div></div>
+        <div class="day-media"><img src="https://www.img-ikyu.com/contents/dg/yahoo_contents/kanko/area/tokyo_asakusa.jpg" alt="Tokyo Day 02" loading="lazy"></div>
+        <div class="day-content">
+          <h3 class="day-title"><span class="lang-en">DAY 02 · Tokyo</span><span class="lang-zh">第2天 · 东京</span></h3>
+          <div class="day-subtitle"><span class="lang-en">Senso-ji Dawn Shoot · Harajuku & Meiji Shrine</span><span class="lang-zh">浅草寺晨拍 · 原宿与明治神宫</span></div>
+          <div class="day-copy"><span class="lang-en">Capture Senso-ji in quiet morning light, master nigiri knife and rice craft with an Edomae sushi chef, and explore Harajuku &amp; Meiji Shrine.</span><span class="lang-zh">清晨错峰拍摄浅草寺光影，随后跟随江户前寿司职人亲手握制生鱼片寿司，午后漫步明治神宫与原宿街区。</span></div>
+          <div class="day-meta">
+            <div class="day-meta-box"><strong><span class="lang-en">STAY</span><span class="lang-zh">酒店</span></strong><span class="lang-en">Hotel Gracery Shinjuku</span><span class="lang-zh">新宿格拉斯丽酒店 · Hotel Gracery Shinjuku</span></div>
+            <div class="day-meta-box"><strong><span class="lang-en">TASTE</span><span class="lang-zh">美食</span></strong><span class="lang-en">Handcrafted Edomae Sushi &amp; Sashimi</span><span class="lang-zh">手作江户前寿司与时令刺身</span></div>
+          </div>
+          <div class="day-card-footer">
+            <div class="day-frame">FRAME 02 · 第2帧：神圣与街头</div>
+            <span class="day-detail-btn"><span class="lang-en">Cuisine · Hotel · Craft ↗</span><span class="lang-zh">查看美食 · 酒店 · 体验 ↗</span></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 03 -->
+      <article class="day-card" data-day="3" tabindex="0" role="button" aria-label="View Day 03 details">
+        <div><div class="day-num">03</div><div class="day-city">Tokyo</div></div>
+        <div class="day-media"><img src="https://www.jal.co.jp/id/en/guide-to-japan/destinations/articles/tokyo/japan-pop-culture-in-shibuya-and-nearby/_jcr_content/root/responsivegrid/sectioncontainer_cop/image.coreimg.jpeg/1776406980144.jpeg" alt="Tokyo Day 03" loading="lazy"></div>
+        <div class="day-content">
+          <h3 class="day-title"><span class="lang-en">DAY 03 · Tokyo</span><span class="lang-zh">第3天 · 东京</span></h3>
+          <div class="day-subtitle"><span class="lang-en">Shibuya / Nakano Photo &amp; Short-Film Lab · Yokocho Oden &amp; Ramen</span><span class="lang-zh">涩谷 / 中野摄影与短片工作坊 · 横丁关东煮与深夜拉面</span></div>
+          <div class="day-copy"><span class="lang-en">Train with Tokyo visual directors on motion framing and night reels, then warm up at a classic lantern yokocho with simmering oden and tonkotsu ramen.</span><span class="lang-zh">跟随东京影像导师实战街头动态构图与短片剪辑，夜晚钻进灯笼横丁品尝高汤关东煮与浓厚豚骨拉面。</span></div>
+          <div class="day-meta">
+            <div class="day-meta-box"><strong><span class="lang-en">STAY</span><span class="lang-zh">酒店</span></strong><span class="lang-en">Hotel Gracery Shinjuku</span><span class="lang-zh">新宿格拉斯丽酒店 · Hotel Gracery Shinjuku</span></div>
+            <div class="day-meta-box"><strong><span class="lang-en">TASTE</span><span class="lang-zh">美食</span></strong><span class="lang-en">Tokyo Yokocho Oden &amp; Artisan Ramen</span><span class="lang-zh">东京横丁高汤关东煮与职人拉面</span></div>
+          </div>
+          <div class="day-card-footer">
+            <div class="day-frame">FRAME 03 · 第3帧：城市律动</div>
+            <span class="day-detail-btn"><span class="lang-en">Cuisine · Hotel · Craft ↗</span><span class="lang-zh">查看美食 · 酒店 · 体验 ↗</span></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 04 -->
+      <article class="day-card" data-day="4" tabindex="0" role="button" aria-label="View Day 04 details">
+        <div><div class="day-num">04</div><div class="day-city">Tokyo</div></div>
+        <div class="day-media"><img src="https://cdn.getyourguide.com/image/%7Boptions%7D/tour_img/b71211cda713258fd695207e8de8a0124cd9fe57088f0432ddf652bcc9d27437.jpg" alt="Tokyo Day 04" loading="lazy"></div>
+        <div class="day-content">
+          <h3 class="day-title"><span class="lang-en">DAY 04 · Tokyo</span><span class="lang-zh">第4天 · 东京</span></h3>
+          <div class="day-subtitle"><span class="lang-en">Yoyogi–Odaiba Cycling · Toyosu Seafood Sashimi Bowl · Bay Sunset</span><span class="lang-zh">代代木—台场城市骑行 · 丰洲海鲜刺身丼 · 东京湾日落拍摄</span></div>
+          <div class="day-copy"><span class="lang-en">Ride from leafy Yoyogi across Tokyo Bay to Odaiba, enjoy a fresh Toyosu seafood sashimi feast, and shoot golden-hour skyline reflections.</span><span class="lang-zh">从代代木绿荫骑行至台场海滨，午餐享用丰洲市场直送海鲜刺身拼盘，黄昏定格东京湾日落与跨海大桥。</span></div>
+          <div class="day-meta">
+            <div class="day-meta-box"><strong><span class="lang-en">STAY</span><span class="lang-zh">酒店</span></strong><span class="lang-en">Hotel Gracery Shinjuku</span><span class="lang-zh">新宿格拉斯丽酒店 · Hotel Gracery Shinjuku</span></div>
+            <div class="day-meta-box"><strong><span class="lang-en">TASTE</span><span class="lang-zh">美食</span></strong><span class="lang-en">Toyosu Fresh Seafood Sashimi &amp; Kaisendon</span><span class="lang-zh">丰洲直送海鲜刺身拼盘与海鲜丼</span></div>
+          </div>
+          <div class="day-card-footer">
+            <div class="day-frame">FRAME 04 · 第4帧：绿色与未来</div>
+            <span class="day-detail-btn"><span class="lang-en">Cuisine · Hotel · Craft ↗</span><span class="lang-zh">查看美食 · 酒店 · 体验 ↗</span></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 05 -->
+      <article class="day-card" data-day="5" tabindex="0" role="button" aria-label="View Day 05 details">
+        <div><div class="day-num">05</div><div class="day-city">Tokyo → Kyoto</div></div>
+        <div class="day-media"><img src="assets/u937.jpg" alt="Tokyo to Kyoto Day 05" loading="lazy"></div>
+        <div class="day-content">
+          <h3 class="day-title"><span class="lang-en">DAY 05 · Tokyo → Kyoto</span><span class="lang-zh">第5天 · 东京 → 京都</span></h3>
+          <div class="day-subtitle"><span class="lang-en">Tokaido Shinkansen (Mt. Fuji Window) · Nishiki Market Culinary Walk · Gion</span><span class="lang-zh">东海道新干线（富士山侧） · 锦市场京味寻食 · 祇园暮色</span></div>
+          <div class="day-copy"><span class="lang-en">Travel hands-free by Shinkansen with Mt. Fuji window seats, then taste Kyoto’s “Kitchen” at Nishiki Market before an evening lantern walk in Gion.</span><span class="lang-zh">行李专车直送京都，搭乘新干线富士山侧景观席抵达古都，午后深入锦市场品尝京风小食并夜游祇园花见小路。</span></div>
+          <div class="day-meta">
+            <div class="day-meta-box"><strong><span class="lang-en">STAY</span><span class="lang-zh">酒店</span></strong><span class="lang-en">Sakura Terrace Kyoto</span><span class="lang-zh">京都樱花露台酒店 · Sakura Terrace Kyoto</span></div>
+            <div class="day-meta-box"><strong><span class="lang-en">TASTE</span><span class="lang-zh">美食</span></strong><span class="lang-en">Nishiki Market Dashi Tamago &amp; Kyoto Obanzai</span><span class="lang-zh">锦市场高汤玉子烧与京都家常料理</span></div>
+          </div>
+          <div class="day-card-footer">
+            <div class="day-frame">FRAME 05 · 第5帧：富士车窗</div>
+            <span class="day-detail-btn"><span class="lang-en">Cuisine · Hotel · Craft ↗</span><span class="lang-zh">查看美食 · 酒店 · 体验 ↗</span></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 06 -->
+      <article class="day-card" data-day="6" tabindex="0" role="button" aria-label="View Day 06 details">
+        <div><div class="day-num">06</div><div class="day-city">Kyoto</div></div>
+        <div class="day-media"><img src="https://media.cntraveler.com/photos/55ad686d0121edec2570635b/16%3A9/w_2560%2Cc_limit/sake-Fushimi-Inari-Shrine-cr-alamy.jpg" alt="Kyoto Day 06" loading="lazy"></div>
+        <div class="day-content">
+          <h3 class="day-title"><span class="lang-en">DAY 06 · Kyoto</span><span class="lang-zh">第6天 · 京都</span></h3>
+          <div class="day-subtitle"><span class="lang-en">Fushimi Inari Dawn · Artist Calligraphy &amp; Washi Journal Lab · Kyoto Yuba</span><span class="lang-zh">伏见稻荷晨拍 · 艺术家和纸书法与手账工作坊 · 清水寺汤豆腐</span></div>
+          <div class="day-copy"><span class="lang-en">Walk Fushimi Inari’s vermilion gates at dawn, create brush calligraphy &amp; stamp spreads with a Kyoto artist, and savor delicate Kyoto yuba &amp; tofu cuisine.</span><span class="lang-zh">清晨错峰拍摄伏见稻荷千本鸟居，午后在京都艺术家工作室体验和纸毛笔书法与视觉手账拼贴，品尝百年汤豆腐料理。</span></div>
+          <div class="day-meta">
+            <div class="day-meta-box"><strong><span class="lang-en">STAY</span><span class="lang-zh">酒店</span></strong><span class="lang-en">Sakura Terrace Kyoto</span><span class="lang-zh">京都樱花露台酒店 · Sakura Terrace Kyoto</span></div>
+            <div class="day-meta-box"><strong><span class="lang-en">TASTE</span><span class="lang-zh">美食</span></strong><span class="lang-en">Higashiyama Kyoto Yuba &amp; Seasonal Tofu</span><span class="lang-zh">东山百年汤豆腐与京野菜料理</span></div>
+          </div>
+          <div class="day-card-footer">
+            <div class="day-frame">FRAME 06 · 第6帧：朱红与墨色</div>
+            <span class="day-detail-btn"><span class="lang-en">Cuisine · Hotel · Craft ↗</span><span class="lang-zh">查看美食 · 酒店 · 体验 ↗</span></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 07 -->
+      <article class="day-card" data-day="7" tabindex="0" role="button" aria-label="View Day 07 details">
+        <div><div class="day-num">07</div><div class="day-city">Kyoto</div></div>
+        <div class="day-media"><img src="assets/u146.webp" alt="Kyoto Day 07" loading="lazy"></div>
+        <div class="day-content">
+          <h3 class="day-title"><span class="lang-en">DAY 07 · Kyoto</span><span class="lang-zh">第7天 · 京都</span></h3>
+          <div class="day-subtitle"><span class="lang-en">Arashiyama Bamboo · Uji Stone-Mill Matcha &amp; Wagashi Craft · Ryokan Kaiseki</span><span class="lang-zh">岚山竹林 · 宇治石臼抹茶与和果子手作 · 日式旅馆怀石晚宴</span></div>
+          <div class="day-copy"><span class="lang-en">Stroll Arashiyama, grind and whisk ceremonial Uji matcha paired with handmade wagashi sweets, and unwind in a traditional ryokan with multi-course kaiseki.</span><span class="lang-zh">晨游岚山竹林秘境，赴宇治体验石臼研磨抹茶与四季和果子手作，夜宿传统日式温泉旅馆并享用正统怀石料理晚宴。</span></div>
+          <div class="day-meta">
+            <div class="day-meta-box"><strong><span class="lang-en">STAY</span><span class="lang-zh">酒店</span></strong><span class="lang-en">Traditional Kyoto Ryokan</span><span class="lang-zh">京都传统日式旅馆 · Traditional Kyoto Ryokan</span></div>
+            <div class="day-meta-box"><strong><span class="lang-en">TASTE</span><span class="lang-zh">美食</span></strong><span class="lang-en">Uji Matcha Wagashi &amp; Ryokan Kaiseki</span><span class="lang-zh">宇治手打抹茶和果子与怀石晚宴</span></div>
+          </div>
+          <div class="day-card-footer">
+            <div class="day-frame">FRAME 07 · 第7帧：静谧与手作</div>
+            <span class="day-detail-btn"><span class="lang-en">Cuisine · Hotel · Craft ↗</span><span class="lang-zh">查看美食 · 酒店 · 体验 ↗</span></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 08 -->
+      <article class="day-card" data-day="8" tabindex="0" role="button" aria-label="View Day 08 details">
+        <div><div class="day-num">08</div><div class="day-city">Kyoto → Osaka</div></div>
+        <div class="day-media"><img src="https://travel.rakuten.com/contents/sites/contents/files/styles/max_1300x1300/public/2023-03/things-to-do-budget-osaka_key.jpg?itok=uWcZNpPj" alt="Osaka Day 08" loading="lazy"></div>
+        <div class="day-content">
+          <h3 class="day-title"><span class="lang-en">DAY 08 · Kyoto → Osaka</span><span class="lang-zh">第8天 · 京都 → 大阪</span></h3>
+          <div class="day-subtitle"><span class="lang-en">Kinkaku-ji · JR Rapid to Osaka · Dotonbori Takoyaki &amp; Kushikatsu Crawl</span><span class="lang-zh">金阁寺 · JR快速赴大阪 · 道顿堀章鱼烧、大阪烧与串炸夜食</span></div>
+          <div class="day-copy"><span class="lang-en">Photograph Kinkaku-ji’s golden reflection, ride JR Rapid to Osaka, and dive into Dotonbori’s neon food alleys for sizzling takoyaki, okonomiyaki and kushikatsu.</span><span class="lang-zh">晨赏金阁寺倒影，乘JR快速前往大阪，夜晚深入道顿堀与法善寺横丁打卡现烤章鱼烧、铁板大阪烧与黄金串炸。</span></div>
+          <div class="day-meta">
+            <div class="day-meta-box"><strong><span class="lang-en">STAY</span><span class="lang-zh">酒店</span></strong><span class="lang-en">Cross Hotel Osaka</span><span class="lang-zh">大阪十字酒店 · Cross Hotel Osaka</span></div>
+            <div class="day-meta-box"><strong><span class="lang-en">TASTE</span><span class="lang-zh">美食</span></strong><span class="lang-en">Takoyaki, Okonomiyaki &amp; Osaka Kushikatsu</span><span class="lang-zh">道顿堀章鱼烧、大阪烧与串炸</span></div>
+          </div>
+          <div class="day-card-footer">
+            <div class="day-frame">FRAME 08 · 第8帧：霓虹滋味</div>
+            <span class="day-detail-btn"><span class="lang-en">Cuisine · Hotel · Craft ↗</span><span class="lang-zh">查看美食 · 酒店 · 体验 ↗</span></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 09 -->
+      <article class="day-card" data-day="9" tabindex="0" role="button" aria-label="View Day 09 details">
+        <div><div class="day-num">09</div><div class="day-city">Osaka</div></div>
+        <div class="day-media"><img src="https://imgcp.aacdn.jp/img-a/1200/900/aa_news/article/2023/03/08/640821c1bc890.jpg" alt="Osaka Day 09" loading="lazy"></div>
+        <div class="day-content">
+          <h3 class="day-title"><span class="lang-en">DAY 09 · Osaka</span><span class="lang-zh">第9天 · 大阪</span></h3>
+          <div class="day-subtitle"><span class="lang-en">Osaka Castle · 10-Frame Curation Lab · Wagyu Teppanyaki Showcase Dinner</span><span class="lang-zh">大阪城 · 10帧作品策展课 · 和牛铁板烧展映庆功晚宴</span></div>
+          <div class="day-copy"><span class="lang-en">Explore Osaka Castle, curate your 10-frame visual sequence with your mentor in the Curation Lab, and celebrate at a Wagyu teppanyaki showcase dinner.</span><span class="lang-zh">上午漫步大阪城公园，午后在导师指导下完成10帧《我的日本风物志》策展排版，晚间举行和牛铁板烧作品展映晚宴。</span></div>
+          <div class="day-meta">
+            <div class="day-meta-box"><strong><span class="lang-en">STAY</span><span class="lang-zh">酒店</span></strong><span class="lang-en">Cross Hotel Osaka</span><span class="lang-zh">大阪十字酒店 · Cross Hotel Osaka</span></div>
+            <div class="day-meta-box"><strong><span class="lang-en">TASTE</span><span class="lang-zh">美食</span></strong><span class="lang-en">Wagyu Teppanyaki Showcase Dinner</span><span class="lang-zh">黑毛和牛铁板烧展映庆功晚宴</span></div>
+          </div>
+          <div class="day-card-footer">
+            <div class="day-frame">FRAMES 09–10 · 第9–10帧：最终篇章</div>
+            <span class="day-detail-btn"><span class="lang-en">Cuisine · Hotel · Craft ↗</span><span class="lang-zh">查看美食 · 酒店 · 体验 ↗</span></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- DAY 10 -->
+      <article class="day-card" data-day="10" tabindex="0" role="button" aria-label="View Day 10 details">
+        <div><div class="day-num">10</div><div class="day-city">Osaka → China</div></div>
+        <div class="day-media"><img src="assets/ue80.jpg" alt="Departure Day 10" loading="lazy"></div>
+        <div class="day-content">
+          <h3 class="day-title"><span class="lang-en">DAY 10 · Osaka → China</span><span class="lang-zh">第10天 · 大阪 → 中国</span></h3>
+          <div class="day-subtitle"><span class="lang-en">Digital Portfolio Upload · Print Zine Handoff · Private KIX Transfer</span><span class="lang-zh">数字作品集导出 · 实体风物志画册印制 · 关西机场专车送机</span></div>
+          <div class="day-copy"><span class="lang-en">Enjoy a relaxed Osaka breakfast, finalize your digital 10-frame gallery &amp; print-zine order, and transfer seamlessly to Kansai Airport (KIX) for your flight home.</span><span class="lang-zh">享用悠闲日式早餐，完成10帧数字作品集归档与实体风物志画册寄送登记，随后搭乘专车前往关西国际机场（KIX）返程。</span></div>
+          <div class="day-meta">
+            <div class="day-meta-box"><strong><span class="lang-en">STAY</span><span class="lang-zh">酒店</span></strong><span class="lang-en">Departure (Flight Home)</span><span class="lang-zh">返程航班（不宿日本）</span></div>
+            <div class="day-meta-box"><strong><span class="lang-en">TASTE</span><span class="lang-zh">美食</span></strong><span class="lang-en">Japanese Breakfast &amp; KIX Matcha Lounge</span><span class="lang-zh">日式晨间早餐与机场抹茶甜品</span></div>
+          </div>
+          <div class="day-card-footer">
+            <div class="day-frame">FULL STORY DELIVERED · 完整故事交付</div>
+            <span class="day-detail-btn"><span class="lang-en">Cuisine · Transfer · Zine ↗</span><span class="lang-zh">查看餐食 · 交付 · 送机 ↗</span></span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="journey-scroll-note"><span class="lang-en">Course-use visual note: selected images come from the user-provided photo set and high-resolution web references for this class prototype. Verify rights before public or commercial use.</span><span class="lang-zh">课程使用说明：部分图片来自你上传的照片素材，部分来自高清网页参考图，用于本次课程原型展示；公开或商业发布前请重新确认图片授权。</span></p>
+  </div>
+</section>
+
+<!-- 10-Day Interactive Modal -->
+<div class="day-modal-backdrop" id="dayDetailModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="day-modal-dialog">
+    <div class="day-modal-header">
+      <div>
+        <div class="day-modal-kicker" id="dmKicker">DAY 01 · TOKYO</div>
+        <h3 class="day-modal-title" id="dmTitle">Tokyo Arrival &amp; Visual Briefing</h3>
+        <div class="day-modal-mission" id="dmMission">FRAME 01 · Neon Arrival</div>
+      </div>
+      <button class="day-modal-close" id="dmClose" type="button" aria-label="Close modal">×</button>
+    </div>
+    <div class="day-modal-body" id="dmBody"></div>
+    <div class="day-modal-nav">
+      <button type="button" id="dmPrev">← <span class="lang-en">Previous Day</span><span class="lang-zh">上一天</span></button>
+      <span style="font-size:.74rem;color:var(--muted);font-weight:700" id="dmCounter">1 / 10</span>
+      <button type="button" id="dmNext"><span class="lang-en">Next Day</span><span class="lang-zh">下一天</span> →</button>
+    </div>
+  </div>
+</div>
+<section class="inclusions section-pad" id="inclusions"><div class="container"><div class="section-heading"><div><p class="overline"><span class="lang-en">WHAT YOU ARE BUYING</span><span class="lang-zh">¥22,800包含什么</span></p><h2><span class="lang-en">Transparent by<br><em>design.</em></span><span class="lang-zh">价格透明，<br><em>体验清晰。</em></span></h2></div><p class="heading-aside"><span class="lang-en">The standard price is land-only and twin-share. International flights are intentionally separated so the package remains transparent.</span><span class="lang-zh">标准价格为仅陆地费用、双人入住。国际机票单独列出，避免把机票成本隐藏在产品价格里。</span></p></div><div class="inclusion-grid"><article class="inclusion-card"><h3><span class="lang-en">INCLUDED</span><span class="lang-zh">费用包含</span></h3><ul><li>9-night accommodation / 9晚住宿</li><li>Shinkansen, JR, local transfers & luggage forwarding / 新干线、JR、本地交通与行李转运</li><li>9 breakfasts + 5 signature meals / 9次早餐 + 5次特色餐</li><li>Photo / short-film / calligraphy / tea / food workshops / 摄影、短片、书法、茶与美食工作坊</li><li>Mandarin visual mentor / 中文视觉导师</li><li>Digital portfolio + printed zine / 数字作品集 + 纸质小册子</li></ul></article><article class="inclusion-card excluded"><h3><span class="lang-en">TRAVELER COVERS</span><span class="lang-zh">游客另行承担</span></h3><ul><li>International China–Japan open-jaw flights / 中日往返开放式航班</li><li>Visa fee / 签证费用</li><li>Mandatory travel & medical insurance / 必要的旅行与医疗保险</li><li>Non-listed meals / 未列明餐食</li><li>Personal shopping / 个人购物</li><li>Single supplement +¥8,150 / 单人房差 +¥8,150</li></ul></article></div><p class="source-note"><span class="lang-en">Pricing is a course-project planning model based on a 12-guest baseline, November shoulder season and supplier assumptions. Live supplier quotes must be confirmed before commercial launch.</span><span class="lang-zh">以上价格为课程项目中的规划模型，基于12人规模、11月肩季和供应商假设。正式商业发布前需以实际供应商报价为准。</span></p></div></section>
+
+<section class="gallery section-pad" id="gallery"><div class="container"><div class="section-heading"><div><p class="overline"><span class="lang-en">VISUAL STORY LIBRARY</span><span class="lang-zh">视觉故事图册</span></p><h2><span class="lang-en">NO IMAGE<br><em>REPEATED.</em></span><span class="lang-zh">每一张，<br><em>只出现一次。</em></span></h2></div><p class="heading-aside"><span class="lang-en">A richer visual library for the project prototype: Tokyo motion, Fuji rail scenes, Kyoto seasons, food and nighttime city life. All gallery images are unique assets and do not repeat the daily journey photographs.</span><span class="lang-zh">这是本次原型网站的完整视觉素材库：东京城市律动、富士铁路、京都季节、在地餐桌与夜间街景。Gallery里的图片均为独立素材，不与10天行程照片重复。</span></p></div><div class="gallery-grid"><button class="gallery-item gallery-wide" type="button" data-full="assets/u021.jpg"><img src="assets/u021.jpg" alt="东京铁路细节" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Tokyo · Transport</span><span class="lang-zh">东京铁路细节</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item" type="button" data-full="assets/u09db.jpg"><img src="assets/u09db.jpg" alt="雨夜街道" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Tokyo · Night</span><span class="lang-zh">雨夜街道</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item" type="button" data-full="assets/u4a6.jpg"><img src="assets/u4a6.jpg" alt="富士山线索" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Fuji · Rail</span><span class="lang-zh">富士山线索</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item gallery-tall" type="button" data-full="assets/u97d.jpg"><img src="assets/u97d.jpg" alt="富士山街巷" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Fuji · Local Life</span><span class="lang-zh">富士山街巷</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item" type="button" data-full="assets/u96.webp"><img src="assets/u96.webp" alt="京都秋色" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Kyoto · Season</span><span class="lang-zh">京都秋色</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item" type="button" data-full="assets/u577.jpg"><img src="assets/u577.jpg" alt="雨中的城市" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Tokyo · Street</span><span class="lang-zh">雨中的城市</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item" type="button" data-full="assets/u91a.jpg"><img src="assets/u91a.jpg" alt="城市灯牌" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Tokyo · Night</span><span class="lang-zh">城市灯牌</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item gallery-tall" type="button" data-full="assets/ub00.jpg"><img src="assets/ub00.jpg" alt="东京塔夜色" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Tokyo · Night</span><span class="lang-zh">东京塔夜色</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item" type="button" data-full="assets/ucbe.jpg"><img src="assets/ucbe.jpg" alt="东京城市天际线" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Tokyo · City</span><span class="lang-zh">东京城市天际线</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item" type="button" data-full="assets/uccc.jpg"><img src="assets/uccc.jpg" alt="在地餐桌" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Japan · Food</span><span class="lang-zh">在地餐桌</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item" type="button" data-full="assets/ud3b.jpg"><img src="assets/ud3b.jpg" alt="富士地区街角" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Fuji · Town</span><span class="lang-zh">富士地区街角</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item" type="button" data-full="assets/ue7b.jpg"><img src="assets/ue7b.jpg" alt="新宿夜行" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Tokyo · City</span><span class="lang-zh">新宿夜行</span></strong><small>IMPRINT · REAL PHOTO</small></span></button><button class="gallery-item" type="button" data-full="assets/u302.jpg"><img src="assets/u302.jpg" alt="东瀛风物瞬间" loading="lazy"><span class="gallery-overlay"><strong><span class="lang-en">Japan · Frame</span><span class="lang-zh">东瀛风物瞬间</span></strong><small>IMPRINT · REAL PHOTO</small></span></button></div><div class="photo-credit"><span class="lang-en">Uploaded photo set integrated into the site: 16 unique user-provided images, plus selected high-resolution web references for destinations not covered by the uploaded set.</span><span class="lang-zh">已将你上传的16张独立照片素材纳入网站，并仅对上传素材未覆盖的关键景点补充少量高清网页参考图。</span></div><div class="gallery-credit"><p><span class="lang-en"><strong>Course-use note.</strong> Images are used for this class prototype. Confirm rights and attribution before any public or commercial publication.</span><span class="lang-zh"><strong>课程使用说明。</strong> 图片仅用于本课程原型；正式公开或商业发布前请确认版权与署名要求。</span></p><a href="#guide"><span class="lang-en">TRIP GUIDE ↗</span><span class="lang-zh">旅行指南 ↗</span></a></div></div></section><div class="lightbox" id="galleryLightbox" aria-hidden="true"><button class="lightbox-close" id="lightboxClose" type="button">×</button><img id="lightboxImage" src="" alt="Expanded destination image"></div>
+
+<section class="trip-guide section-pad" id="guide"><div class="container"><div class="section-heading"><div><p class="overline"><span class="lang-en">PLAN WITH PURPOSE</span><span class="lang-zh">有计划地出发</span></p><h2><span class="lang-en">KNOW BEFORE<br><em>YOU GO.</em></span><span class="lang-zh">出发之前<br><em>先了解。</em></span></h2></div><p class="heading-aside"><span class="lang-en">Japan combines strong tourism infrastructure, multilingual support and efficient transport, making a three-city experience practical for international visitors.</span><span class="lang-zh">日本拥有成熟的旅游基础设施、多语言支持与高效交通系统，因此三城联程对于国际游客来说具有较高可操作性。</span></p></div><div class="guide-grid"><article><span class="guide-icon">↗</span><p class="guide-label"><span class="lang-en">WHEN TO TRAVEL</span><span class="lang-zh">什么时候去</span></p><h3><span class="lang-en">Match the season</span><span class="lang-zh">根据季节选体验</span></h3><p><span class="lang-en">Japan’s travel calendar changes with cherry blossoms, autumn foliage, winter sports and festivals.</span><span class="lang-zh">樱花、红叶、冬季运动与节庆都会影响旅行体验，出发时间应与目的匹配。</span></p></article><article><span class="guide-icon">⌁</span><p class="guide-label"><span class="lang-en">MOVE SMART</span><span class="lang-zh">聪明出行</span></p><h3><span class="lang-en">Use the rail network</span><span class="lang-zh">利用铁路网络</span></h3><p><span class="lang-en">Shinkansen and local public transport make Tokyo → Kyoto → Osaka a natural multi-city route.</span><span class="lang-zh">新干线与城市公共交通让东京 → 京都 → 大阪成为自然、顺畅的多城路线。</span></p></article><article><span class="guide-icon">✳</span><p class="guide-label"><span class="lang-en">TRAVEL WELL</span><span class="lang-zh">负责任地旅行</span></p><h3><span class="lang-en">Respect place and people</span><span class="lang-zh">尊重地方与社区</span></h3><p><span class="lang-en">Slow down, follow local guidance, and treat neighborhood culture as part of the experience.</span><span class="lang-zh">放慢速度，遵守当地规则，把社区与日常生活本身视为旅行体验的一部分。</span></p></article></div></div></section>
+
+<section class="faq section-pad"><div class="container faq-grid"><div><p class="overline"><span class="lang-en">GOOD QUESTIONS</span><span class="lang-zh">出发前常见问题</span></p><h2><span class="lang-en">BEFORE YOU<br><em>BOOK.</em></span><span class="lang-zh">预订之前<br><em>先想清楚。</em></span></h2><p class="body-copy"><span class="lang-en">The package is designed as a premium experiential small-group journey. Final availability and supplier rates should be confirmed before commercial launch.</span><span class="lang-zh">本产品定位为中高端小团体验型产品，正式商业发布前仍需确认供应商价格、库存与实际运营条件。</span></p></div><div class="faq-list"><details><summary><span class="lang-en">Why only three cities?</span><span class="lang-zh">为什么只选择三座城市？</span></summary><p><span class="lang-en">Three cities create contrast without making the trip feel rushed: Tokyo = move, Kyoto = discover, Osaka = share.</span><span class="lang-zh">三座城市可以形成清晰对比，同时避免频繁换城市：东京负责活力，京都负责文化，大阪负责社交与美食。</span></p></details><details><summary><span class="lang-en">Is the package for first-time Japan travelers?</span><span class="lang-zh">这个产品适合第一次去日本的人吗？</span></summary><p><span class="lang-en">Yes. The package provides a clear structure and transport logic while keeping free time for independent exploration.</span><span class="lang-zh">适合。行程提供清晰的交通与体验框架，同时保留自由探索时间。</span></p></details><details><summary><span class="lang-en">What makes it different from a standard package tour?</span><span class="lang-zh">它与普通跟团游有什么不同？</span></summary><p><span class="lang-en">The experience is organized around visual storytelling: photo / film workshops, 10-frame missions, creative cultural activities and a final portfolio.</span><span class="lang-zh">它围绕视觉叙事展开：摄影 / 短片工作坊、10帧视觉任务、文化创作体验与最终作品集。</span></p></details><details><summary><span class="lang-en">What does RMB ¥22,800 include?</span><span class="lang-zh">¥22,800具体包含什么？</span></summary><p><span class="lang-en">It is a land-only, twin-share price covering 9 nights, domestic rail and transfers, listed workshops and meals, the Mandarin visual mentor and portfolio outputs. International flights, visa, insurance and personal shopping are excluded.</span><span class="lang-zh">这是仅陆地费用、双人入住价格，包含9晚住宿、国内铁路与接送、列明工作坊与餐食、中文视觉导师及作品集。国际机票、签证、保险和个人购物另计。</span></p></details><details><summary><span class="lang-en">Can I join without being a professional photographer?</span><span class="lang-zh">没有专业摄影基础也可以参加吗？</span></summary><p><span class="lang-en">Yes. The product is designed around observation and visual storytelling rather than professional equipment. Smartphone or camera users can both participate.</span><span class="lang-zh">可以。产品强调观察与视觉叙事，而不是专业器材门槛；手机或相机用户都可以参加。</span></p></details></div></div></section>
+
+<section class="contact section-pad" id="contact"><div class="container contact-grid"><div class="contact-copy"><p class="overline"><span class="lang-en">YOUR NEXT CHAPTER STARTS HERE</span><span class="lang-zh">下一段旅程，从这里开始</span></p><h2><span class="lang-en">READY TO<br><em>MOVE?</em></span><span class="lang-zh">准备好<br><em>出发了吗？</em></span></h2><p><span class="lang-en">Ask about the 10-day itinerary, the Visual Passport, cohort dates, early-bird eligibility, rooming and the direct WeChat booking route.</span><span class="lang-zh">可咨询10天行程、Visual Passport、出团日期、早鸟资格、拼房与微信直订流程。</span></p><div class="contact-note"><span class="pulse-dot"></span><span class="lang-en">WECHAT KEYWORD: 风物 · JAPAN IN MOTION</span><span class="lang-zh">微信关键词：风物 · JAPAN IN MOTION</span></div></div><form class="contact-form" id="contactForm"><div class="form-row"><label for="name"><span class="lang-en">YOUR NAME</span><span class="lang-zh">姓名</span></label><input id="name" required placeholder="Name / 姓名"></div><div class="form-row"><label for="email">EMAIL</label><input id="email" type="email" required placeholder="you@example.com"></div><div class="form-row"><label for="travelDate"><span class="lang-en">PREFERRED TRAVEL DATE</span><span class="lang-zh">计划出发时间</span></label><input id="travelDate" placeholder="e.g. October 2027 / 例如：2027年10月"></div><div class="form-row"><label for="style"><span class="lang-en">WHAT ARE YOU LOOKING FOR?</span><span class="lang-zh">你更想要什么？</span></label><select id="style"><option value="Active city exploration">Photography & visual storytelling / 摄影与视觉叙事</option><option value="Culture and slow travel">Culture & craft / 文化与手作</option><option value="Food and local life">Food & local life / 美食与在地生活</option><option value="Balanced experience">Balanced 10-day journey / 综合10天体验</option></select></div><div class="form-row"><label for="message"><span class="lang-en">TELL US MORE</span><span class="lang-zh">更多需求</span></label><textarea id="message" rows="4" placeholder="Travel style, group size, questions... / 旅行偏好、人数或问题……"></textarea></div><button class="button button-wine form-submit" type="submit"><span class="lang-en">Prepare enquiry email</span><span class="lang-zh">生成咨询邮件</span><span>↗</span></button><p class="form-hint"><span class="lang-en">Demo only. No data is stored by this page.</span><span class="lang-zh">演示版本：本页面不会保存你的信息。</span></p><p class="form-status" id="formStatus"></p></form></div></section>
+</main>
+<footer class="footer"><div class="container footer-main"><a class="brand" href="#home"><img class="brand-logo" src="assets/imprint-logo.png" alt="IMPRINT logo"></a><p><span class="lang-en">MOVE FURTHER. SEE MORE.</span><span class="lang-zh">走得更远，看得更深。</span></p><a class="back-top" href="#top"><span class="lang-en">BACK TO TOP ↑</span><span class="lang-zh">返回顶部 ↑</span></a></div><div class="container footer-bottom"><p>© <span id="year"></span> IMPRINT — JAPAN IN MOTION</p><p><span class="lang-en">Course prototype. Product content based on IMPRINT Marketing Mix Project and Japan Tourist Destination Profile; verify live availability and image licensing before public sale.</span><span class="lang-zh">课程原型网站。产品内容基于IMPRINT Marketing Mix Project与Japan Tourist Destination Profile；公开发布前需确认实时库存、供应商条件与图片许可。</span></p></div></footer>
+<script>
+const root=document.documentElement;
+const toggle=document.getElementById('langToggle');
+function setLang(lang){root.dataset.lang=lang; localStorage.setItem('imprintJapanLang',lang); toggle.textContent=lang==='en'?'中文':'EN'; document.title=lang==='en'?'IMPRINT | JAPAN IN MOTION':'IMPRINT｜日本·动感之旅';}
+setLang(localStorage.getItem('imprintJapanLang')||'en');
+toggle.addEventListener('click',()=>setLang(root.dataset.lang==='en'?'zh':'en'));
+const menu=document.getElementById('menuToggle'),nav=document.getElementById('navLinks');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open?'true':'false')});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const lightbox=document.getElementById('galleryLightbox'),lightImg=document.getElementById('lightboxImage');
+document.querySelectorAll('.gallery-item').forEach(item=>item.addEventListener('click',()=>{lightImg.src=item.dataset.full;lightbox.classList.add('open');lightbox.setAttribute('aria-hidden','false')}));
+function closeLightbox(){lightbox.classList.remove('open');lightbox.setAttribute('aria-hidden','true');lightImg.src=''}
+document.getElementById('lightboxClose').addEventListener('click',closeLightbox);lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('name').value.trim();const email=document.getElementById('email').value.trim();const date=document.getElementById('travelDate').value.trim();const style=document.getElementById('style').value;const msg=document.getElementById('message').value.trim();const subject=encodeURIComponent('JAPAN IN MOTION enquiry');const body=encodeURIComponent(`Name: ${name}
+Email: ${email}
+Preferred date: ${date}
+Travel style: ${style}
+Message: ${msg}`);window.location.href=`mailto:imprint@example.com?subject=${subject}&body=${body}`;document.getElementById('formStatus').textContent=root.dataset.lang==='en'?'Your email app should open with the enquiry prepared.':'你的邮件应用将打开，并自动生成咨询内容。'});
+
+/* === 10-DAY ITINERARY INTERACTIVE MODAL DATA & CONTROLLER === */
+const DAY_DETAILS = {
+  1: {
+    kickerEn: 'DAY 01 · TOKYO',
+    kickerZh: '第1天 · 东京',
+    titleEn: 'Arrival & Shinjuku Neon Welcome',
+    titleZh: '抵达东京与新宿霓虹欢迎',
+    missionEn: 'FRAME 01 · Neon Arrival',
+    missionZh: '第1帧 · 霓虹抵达',
+    showHotel: true,
+    hotelTitleEn: 'Hotel Gracery Shinjuku · Check-in for Nights 1–4',
+    hotelTitleZh: '新宿格拉斯丽酒店 · 入住第1晚（连住4晚）',
+    foods: [
+      {
+        tagEn: 'WELCOME DINNER · WAGYU',
+        tagZh: '欢迎晚宴 · 和牛寿喜烧',
+        nameEn: 'A5 Kuroge Wagyu Sukiyaki Pot',
+        nameZh: 'A5黑毛和牛寿喜烧锅物',
+        descEn: 'Thinly sliced marbled Wagyu simmered in sweet soy broth with tofu and seasonal vegetables.',
+        descZh: '薄切A5和牛在甘甜寿喜烧汁中快速涮煮，搭配豆腐、香菇与时令蔬菜。',
+        img: 'https://cdn.shopify.com/s/files/1/0520/1739/7957/files/wagyu-sukiyaki-pot.png?v=1771913236',
+      },
+      {
+        tagEn: 'LATE-NIGHT · YAKITORI',
+        tagZh: '深夜小食 · 炭火串烧',
+        nameEn: 'Shinjuku Binchotan Yakitori',
+        nameZh: '新宿备长炭鸡肉串烧',
+        descEn: 'Charcoal-grilled chicken skewers from Shinjuku’s classic yokocho dining scene.',
+        descZh: '体验新宿横丁文化，品尝备长炭炙烤鸡腿、葱肉串与鸡肉丸。',
+        img: 'https://www.onesupermarket.es/cdn/shop/files/yakitori_1_177d089c-e621-4832-b0b7-618f79ba175a.png?v=1700515132&width=1800',
+      }
+    ],
+    stays: [
+      {
+        tagEn: 'GUEST ROOM · TWIN',
+        tagZh: '客房 · 双床房',
+        nameEn: 'Standard Twin Room',
+        nameZh: '标准双床客房',
+        descEn: 'A compact urban twin room for resetting after arrival and charging camera gear.',
+        descZh: '城市型双床房，方便第一晚休息、整理器材与为第二天晨拍充电。',
+        img: 'https://rakuten5.jp/whg/gsij/idx/room_b.jpg',
+      },
+    ],
+    experiences: [
+      {
+        tagEn: 'ORIENTATION · VISUAL PASSPORT',
+        tagZh: '创作说明 · Visual Passport',
+        nameEn: 'Visual Passport & 10-Frame Briefing',
+        nameZh: '领取视觉护照与10帧创作任务',
+        descEn: 'Receive the physical passport, learn the visual mission system and set your personal story direction.',
+        descZh: '领取实体《视觉护照》，了解10帧任务规则，并确定属于自己的日本视觉叙事方向。',
+        img: 'assets/u91a.jpg',
+      }
+    ],
+  },
+  2: {
+    kickerEn: 'DAY 02 · TOKYO',
+    kickerZh: '第2天 · 东京',
+    titleEn: 'Sacred & Street Photo Walk',
+    titleZh: '神圣与街头摄影漫步',
+    missionEn: 'FRAME 02 · Sacred & Street',
+    missionZh: '第2帧 · 神圣与街头',
+    showHotel: false,
+    foods: [
+      {
+        tagEn: 'BREAKFAST · SUSHI',
+        tagZh: '早餐 · 江户前寿司',
+        nameEn: 'Edomae Nigiri Sushi',
+        nameZh: '江户前握寿司与时令海鲜',
+        descEn: 'Hand-shaped nigiri with seasonal fish and delicate toppings, presented as a Tokyo breakfast tasting.',
+        descZh: '以当季鱼鲜制作握寿司，作为东京清晨的味觉体验。',
+        img: 'https://www.gourmet.gotokyo.org/user_assets/2026/02/12/0048_article_00_pc.jpg',
+      },
+      {
+        tagEn: 'LOCAL TEPPAN · MONJA',
+        tagZh: '街头铁板 · 文字烧',
+        nameEn: 'Assorted Tokyo Tempura',
+        nameZh: '东京时令天妇罗',
+        descEn: 'Crisp shrimp, shiso and seasonal vegetables served straight from the fryer.',
+        descZh: '鲜虾、紫苏叶与时令蔬菜现炸天妇罗，体验东京轻盈酥脆的烹饪质感。',
+        img: 'https://rimage.gnst.jp/livejapan.com/public/article/detail/a/00/00/a0000341/img/zh-tw/a0000341_parts_5850d4671097b.jpg?20200706163250=&q=80',
+      }
+    ],
+    stays: [],
+    experiences: [
+      {
+        tagEn: 'HERITAGE WALK · ASAKUSA',
+        tagZh: '文化漫步 · 浅草',
+        nameEn: 'Senso-ji Dawn Photo Walk',
+        nameZh: '浅草寺清晨摄影漫步',
+        descEn: 'Use soft morning light to frame lanterns, temple gates and traditional streets.',
+        descZh: '利用清晨柔光拍摄雷门、浅草寺与传统街巷，完成第2帧。',
+        img: 'assets/u937.jpg',
+      }
+    ],
+  },
+  3: {
+    kickerEn: 'DAY 03 · TOKYO',
+    kickerZh: '第3天 · 东京',
+    titleEn: 'Shibuya Media Lab & Night Food',
+    titleZh: '涩谷影像工作坊与东京夜食',
+    missionEn: 'FRAME 03 · City in Motion',
+    missionZh: '第3帧 · 城市律动',
+    showHotel: false,
+    foods: [
+      {
+        tagEn: 'NOODLE CULTURE · RAMEN',
+        tagZh: '面食文化 · 拉面',
+        nameEn: 'Shoyu Ramen with Chashu & Ajitama',
+        nameZh: '酱油叉烧拉面与溏心蛋',
+        descEn: 'A deep soy-based broth with chashu pork, nori and soft-boiled egg.',
+        descZh: '以醇厚酱油汤底搭配叉烧、海苔与溏心蛋，感受东京夜间拉面文化。',
+        img: 'https://image.kkday.com/v2/image/get/c_fill%2Cq_55%2Ct_webp%2Cw_960/s1.kkday.com/product_274480/20250320020103_Ocu27/png',
+      },
+      {
+        tagEn: 'NIGHT COMFORT · ODEN',
+        tagZh: '暖心夜食 · 关东煮',
+        nameEn: 'Tokyo Oden Selection',
+        nameZh: '东京关东煮',
+        descEn: 'Daikon, egg, fish cakes and tofu pouches simmered in clear dashi.',
+        descZh: '萝卜、玉子、鱼饼与豆腐包浸在清澈高汤中，是街拍后的经典夜食。',
+        img: 'https://rimage.savorjapan.com/svj/image/discover_oishii_japan/3886/article_302019_w640z.jpg',
+      }
+    ],
+    stays: [],
+    experiences: [
+      {
+        tagEn: 'CORE WORKSHOP · MEDIA PROS',
+        tagZh: '核心工作坊 · 影像导师',
+        nameEn: 'Shibuya / Nakano Photo & Short-Film Lab',
+        nameZh: '涩谷 / 中野摄影与短片工作坊',
+        descEn: 'Learn framing, motion blur, sequencing and short-form editing with media professionals.',
+        descZh: '学习构图、运动拖影、镜头排序与短视频剪辑，形成第3帧城市律动。',
+        img: 'assets/u09db.jpg',
+      }
+    ],
+  },
+  4: {
+    kickerEn: 'DAY 04 · TOKYO',
+    kickerZh: '第4天 · 东京',
+    titleEn: 'Green & Future',
+    titleZh: '绿色与未来',
+    missionEn: 'FRAME 04 · Green & Future',
+    missionZh: '第4帧 · 绿色与未来',
+    showHotel: false,
+    foods: [
+      {
+        tagEn: 'SEAFOOD · DONBURI',
+        tagZh: '海鲜 · 海鲜丼',
+        nameEn: 'Toyosu Sashimi & Kaisendon',
+        nameZh: '丰洲刺身拼盘与海鲜丼',
+        descEn: 'Fresh seafood served over seasoned rice with tuna, shrimp, salmon roe and uni.',
+        descZh: '品尝丰洲市场风格海鲜丼，以金枪鱼、甜虾、鱼籽与海胆组成丰盛一碗。',
+        img: 'https://tblg.k-img.com/restaurant/images/Rvw/239640/640x640_rect_267c543b73b78756262bbee3845828d1.jpg',
+      },
+      {
+        tagEn: 'CAFE STOP · PANCAKES',
+        tagZh: '咖啡休息 · 舒芙蕾松饼',
+        nameEn: 'Tokyo Bay Soufflé Pancakes',
+        nameZh: '东京湾舒芙蕾松饼与咖啡',
+        descEn: 'Light Japanese soufflé pancakes with whipped cream and maple syrup after cycling.',
+        descZh: '骑行抵达海湾后享用蓬松日式舒芙蕾松饼与精品咖啡。',
+        img: 'https://media.vogue.fr/photos/5c2f468270f7c273197c5ebc/1%3A1/w_960%2Ch_960%2Cc_limit/les_pancakes_fluffy_ou_la_nouvelle_tendance_food_du_japon_7980.jpeg',
+      }
+    ],
+    stays: [],
+    experiences: [
+      {
+        tagEn: 'ACTIVE RECREATION · CYCLING',
+        tagZh: '城市轻运动 · 骑行',
+        nameEn: 'Yoyogi → Odaiba Waterfront Cycling',
+        nameZh: '代代木至台场滨海骑行',
+        descEn: 'Cycle from green Tokyo parkland toward the futuristic waterfront and bridge views.',
+        descZh: '从代代木绿地一路骑向台场海湾，将城市、自然与未来建筑连接起来。',
+        img: 'https://images.unsplash.com/photo-1684877217817-03df38f83895?auto=format&fit=crop&w=1600&q=88',
+      },
+      {
+        tagEn: 'FUTURE CULTURE · MIRAIKAN',
+        tagZh: '未来文化 · 科技',
+        nameEn: 'Miraikan Robotics & Sunset Shoot',
+        nameZh: '日本科学未来馆与台场日落',
+        descEn: 'Explore robotics and emerging technology, then capture sunset on the waterfront.',
+        descZh: '探访机器人与未来科技展陈，日落后在台场海滨完成第4帧。',
+        img: 'assets/ucbe.jpg',
+      }
+    ],
+  },
+  5: {
+    kickerEn: 'DAY 05 · TOKYO → KYOTO',
+    kickerZh: '第5天 · 东京 → 京都',
+    titleEn: 'Window to Fuji',
+    titleZh: '富士车窗与古都初见',
+    missionEn: 'FRAME 05 · Window to Fuji',
+    missionZh: '第5帧 · 富士车窗',
+    showHotel: true,
+    hotelTitleEn: 'Sakura Terrace Kyoto · Check-in for Nights 5–6',
+    hotelTitleZh: '京都樱花露台酒店 · 入住第1晚（连住2晚）',
+    foods: [
+      {
+        tagEn: 'KYOTO MARKET · OBANZAI',
+        tagZh: '京都市场 · おばんざい',
+        nameEn: 'Seasonal Kyoto Obanzai Set',
+        nameZh: '京都季节家常料理拼盘',
+        descEn: 'Small seasonal plates featuring local vegetables, tofu and gentle dashi flavors.',
+        descZh: '以京野菜、豆制品和高汤为主的季节小菜拼盘，体现京都日常饮食美学。',
+        img: 'https://magazine.hitosara.com/image/4771/MC_4771_178666_1.jpg',
+      },
+      {
+        tagEn: 'TEMPURA · MARKET SNACK',
+        tagZh: '市场小食 · 天妇罗',
+        nameEn: 'Kinako Warabi Mochi with Kuromitsu',
+        nameZh: '黄豆粉黑蜜蕨饼',
+        descEn: 'Soft Kyoto warabi mochi dusted with kinako and finished with kuromitsu syrup.',
+        descZh: '京都传统蕨饼裹上香浓黄豆粉，再淋黑蜜，作为锦市场与祇园初见后的轻甜收尾。',
+        img: 'https://www.fourseasons.com/alt/img-opt/~70.1530.0%2C0000-14%2C4182-3000%2C0000-1687%2C5000/publish/content/dam/fourseasons/images/web/KYO/KYO_2686_original.jpg',
+      }
+    ],
+    stays: [
+      {
+        tagEn: 'GUEST ROOM · KYOTO',
+        tagZh: '客房 · 京都风格',
+        nameEn: 'Sakura Terrace Twin Room',
+        nameZh: '樱花露台双床房',
+        descEn: 'A warm, quiet room with natural wood tones and a calm base for Kyoto exploration.',
+        descZh: '以温暖木色为主的安静双床客房，适合作为京都两晚的城市基地。',
+        img: 'https://images.trvl-media.com/lodging/8000000/7300000/7297800/7297785/cd673218.jpg?h=800&impolicy=fcrop&quality=medium&w=1200',
+      },
+    ],
+    experiences: [
+      {
+        tagEn: 'RAIL JOURNEY · FUJI',
+        tagZh: '铁道旅程 · 富士山',
+        nameEn: 'Mt. Fuji-Side Tokaido Shinkansen Seat',
+        nameZh: '东海道新干线富士山侧景观席',
+        descEn: 'Reserve the Fuji-side window where possible and turn the transfer into Frame 05.',
+        descZh: '尽量预留富士山侧车窗，将东京到京都的转场本身变成第5帧。',
+        img: 'assets/u4a6.jpg',
+      },
+      {
+        tagEn: 'TWILIGHT · GION',
+        tagZh: '黄昏漫步 · 祇园',
+        nameEn: 'Gion Shirakawa & Hanamikoji Walk',
+        nameZh: '祇园白川与花见小路暮色漫步',
+        descEn: 'Lanterns, machiya facades and quiet canals create the first visual rhythm of Kyoto.',
+        descZh: '以灯笼、町家与白川小河组成京都第一段视觉节奏。',
+        img: 'assets/u96.webp',
+      }
+    ],
+  },
+  6: {
+    kickerEn: 'DAY 06 · KYOTO',
+    kickerZh: '第6天 · 京都',
+    titleEn: 'Vermilion & Ink',
+    titleZh: '朱红与墨色',
+    missionEn: 'FRAME 06 · Vermilion & Ink',
+    missionZh: '第6帧 · 朱红与墨色',
+    showHotel: false,
+    foods: [
+      {
+        tagEn: 'TOFU CULTURE · YUBA',
+        tagZh: '豆制品文化 · 汤叶',
+        nameEn: 'Higashiyama Fresh Yuba Hot Pot',
+        nameZh: '东山现捞汤叶豆腐小锅',
+        descEn: 'Silky yuba lifted from a warm soy-milk pot and served with seasonal Kyoto vegetables.',
+        descZh: '从豆浆锅中现捞汤叶，搭配京野菜与清雅蘸汁，体现京都豆制品文化。',
+        img: 'https://image.hitosara.com/gg/image/plan/0031/049/662/0031049662P54103.jpg',
+      },
+      {
+        tagEn: 'TEA DESSERT · HOJICHA',
+        tagZh: '茶点 · 焙茶',
+        nameEn: 'Roasted Hojicha Parfait',
+        nameZh: '京都焙茶芭菲',
+        descEn: 'Roasted hojicha layered with cream, red bean and seasonal sweets.',
+        descZh: '浓郁焙茶搭配奶油、红豆与季节甜点，适合书法课后的京都茶歇。',
+        img: 'https://image.news.livedoor.com/newsimage/stf/e/2/e2643_230_fb343729_357146d5.jpg',
+      }
+    ],
+    stays: [],
+    experiences: [
+      {
+        tagEn: 'CULTURAL WORKSHOP · SHODO',
+        tagZh: '文化工作坊 · 书法',
+        nameEn: 'Kyoto Artist Calligraphy & Visual Journal Lab',
+        nameZh: '京都艺术家书法与视觉手账工作坊',
+        descEn: 'Translate the morning’s colors and textures into brushwork, stamps and a journal spread.',
+        descZh: '把伏见稻荷的朱红、纸张肌理与街巷观察转化为毛笔字、印章和手账。',
+        img: 'assets/u146.webp',
+      }
+    ],
+  },
+  7: {
+    kickerEn: 'DAY 07 · KYOTO',
+    kickerZh: '第7天 · 京都',
+    titleEn: 'Stillness & Craft',
+    titleZh: '静谧与手作',
+    missionEn: 'FRAME 07 · Stillness & Craft',
+    missionZh: '第7帧 · 静谧与手作',
+    showHotel: true,
+    hotelTitleEn: 'Traditional Kyoto Ryokan · One-night Cultural Stay',
+    hotelTitleZh: '京都传统日式旅馆 · 入住1晚（一泊二食）',
+    foods: [
+      {
+        tagEn: 'RYOKAN DINNER · KAISEKI',
+        tagZh: '旅馆晚宴 · 怀石料理',
+        nameEn: 'Seasonal Kyoto Kaiseki Course',
+        nameZh: '四季旬味京都怀石料理',
+        descEn: 'A multi-course dinner built around seasonal ingredients, tableware and presentation.',
+        descZh: '以时令食材、器皿与摆盘为核心的多道怀石晚宴，本身就是一场视觉创作。',
+        img: 'https://rimage.gnst.jp/rest/img/ew5en2va0000/s_0nca.jpg?t=1521078023',
+      },
+      {
+        tagEn: 'TEA & WAGASHI · UJI',
+        tagZh: '茶与和果子 · 宇治',
+        nameEn: 'Stone-Milled Uji Matcha & Nerikiri',
+        nameZh: '石臼宇治抹茶与炼切和果子',
+        descEn: 'Freshly whisked matcha paired with handmade seasonal nerikiri sweets.',
+        descZh: '现磨现点的宇治抹茶搭配四季炼切和果子，完成第7帧的色彩与手作记录。',
+        img: 'https://blog.lemarchejaponais.fr/images/wagashi-traditionnels-confiserie-japonaise_1311.jpeg',
+      }
+    ],
+    stays: [
+      {
+        tagEn: 'RYOKAN ROOM · TATAMI',
+        tagZh: '旅馆客房 · 榻榻米',
+        nameEn: 'Traditional Tatami Room',
+        nameZh: '正统榻榻米和室',
+        descEn: 'A quiet traditional room with tatami, shoji and seasonal garden views.',
+        descZh: '榻榻米、障子与庭院景观构成京都传统住宿体验。',
+        img: 'https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=1600&q=88',
+      },
+      {
+        tagEn: 'BATH & ENG[AWA]A',
+        tagZh: '旅馆公区 · 汤泉',
+        nameEn: 'Cypress Bath & Engawa',
+        nameZh: '桧木浴池与庭院缘侧',
+        descEn: 'A slow evening bath and engawa pause before the kaiseki dinner.',
+        descZh: '怀石晚宴前享受桧木汤泉与缘侧庭院静坐，放慢旅行节奏。',
+        img: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1600&q=88',
+      }
+    ],
+    experiences: [
+      {
+        tagEn: 'NATURE · ARASHIYAMA',
+        tagZh: '自然观察 · 岚山',
+        nameEn: 'Arashiyama Bamboo & Togetsukyo Walk',
+        nameZh: '岚山竹林与渡月桥晨间漫步',
+        descEn: 'Photograph repetition, rhythm and silence in the bamboo landscape before the crowds arrive.',
+        descZh: '晨间进入岚山，以竹林线条、光影节奏与渡月桥完成第7帧自然叙事。',
+        img: 'https://images.unsplash.com/photo-1782936629133-f87bd651a299?auto=format&fit=crop&w=1600&q=88',
+      }
+    ],
+  },
+  8: {
+    kickerEn: 'DAY 08 · KYOTO → OSAKA',
+    kickerZh: '第8天 · 京都 → 大阪',
+    titleEn: 'Gold to Neon',
+    titleZh: '从金阁到霓虹',
+    missionEn: 'FRAME 08 · Flavors of Neon',
+    missionZh: '第8帧 · 霓虹滋味',
+    showHotel: true,
+    hotelTitleEn: 'Cross Hotel Osaka · Check-in for Nights 8–9',
+    hotelTitleZh: '大阪十字酒店 · 入住第1晚（连住2晚）',
+    foods: [
+      {
+        tagEn: 'OSAKA STREET · TAKOYAKI',
+        tagZh: '大阪街头 · 章鱼烧',
+        nameEn: 'Dotonbori Takoyaki',
+        nameZh: '道顿堀现烤章鱼烧',
+        descEn: 'Hot octopus balls finished with sauce, mayonnaise, aonori and dancing bonito flakes.',
+        descZh: '现烤章鱼烧搭配酱汁、蛋黄酱、青海苔与飘舞柴鱼片。',
+        img: 'https://www.datocms-assets.com/101439/1724941220-takoyaki.jpg?auto=format&fit=crop&h=800&w=1200',
+      },
+      {
+        tagEn: 'TEPPAN · OKONOMIYAKI',
+        tagZh: '铁板料理 · 大阪烧',
+        nameEn: 'Osaka-Style Okonomiyaki',
+        nameZh: '大阪烧',
+        descEn: 'A savory cabbage pancake cooked on a hot plate and finished with local sauce.',
+        descZh: '以包菜、猪肉和面糊制作的铁板大阪烧，是大阪“吃得开心”的代表。',
+        img: 'https://wahin.jp/images/gourmet_okonomiyaki.webp',
+      }
+    ],
+    stays: [
+      {
+        tagEn: 'GUEST ROOM · OSAKA',
+        tagZh: '客房 · 现代设计',
+        nameEn: 'Cross Hotel Osaka Twin Room',
+        nameZh: '大阪十字酒店双床房',
+        descEn: 'A modern twin room in the heart of Namba / Dotonbori.',
+        descZh: '位于难波与道顿堀核心区域的现代设计双床房，方便夜间步行探索。',
+        img: 'https://cross-osaka.orixhotelsandresorts.com/uploads/2023/07/81ca9c1198f52ff07930439374625eb8-scaled.jpg',
+      },
+      {
+        tagEn: 'PUBLIC AREA · LOUNGE',
+        tagZh: '酒店公区 · 城市休息',
+        nameEn: 'Cross Lobby & Lounge',
+        nameZh: '酒店大堂与休息区',
+        descEn: 'A design-led lobby and lounge that works as the group’s Osaka base.',
+        descZh: '现代艺术感大堂与休息空间，为大阪两晚提供稳定的城市基地。',
+        img: 'https://cross-osaka.orixhotelsandresorts.com/uploads/2023/07/cross_deluxe_double-scaled.jpg',
+      }
+    ],
+    experiences: [
+      {
+        tagEn: 'FOOD WALK · DOTONBORI',
+        tagZh: '美食探索 · 道顿堀',
+        nameEn: 'Dotonbori & Hozenji Yokocho Night Walk',
+        nameZh: '道顿堀与法善寺横丁夜间寻味',
+        descEn: 'Move from gold-leaf Kyoto aesthetics into Osaka’s neon and street-food culture.',
+        descZh: '从京都精致的金色与静谧，切换到大阪霓虹、美食与夜生活节奏。',
+        img: 'assets/u577.jpg',
+      }
+    ],
+  },
+  9: {
+    kickerEn: 'DAY 09 · OSAKA',
+    kickerZh: '第9天 · 大阪',
+    titleEn: 'Curation Lab & Showcase Dinner',
+    titleZh: '作品策展课与展映晚宴',
+    missionEn: 'FRAMES 09–10 · Finale',
+    missionZh: '第9–10帧 · 最终篇章',
+    showHotel: false,
+    foods: [
+      {
+        tagEn: 'CHEF TABLE · TEPPANYAKI',
+        tagZh: '主厨铁板 · 和牛',
+        nameEn: 'A5 Wagyu Teppanyaki & Seasonal Seafood',
+        nameZh: 'A5和牛铁板烧与时令海鲜',
+        descEn: 'Chef-seared Wagyu with seasonal seafood, vegetables and garlic rice.',
+        descZh: '主厨现场炙烤A5和牛与时令海鲜，搭配蔬菜与蒜香炒饭，作为结营晚宴。',
+        img: 'https://tblg.k-img.com/restaurant/images/Rvw/100246/640x640_rect_100246905.jpg',
+      },
+      {
+        tagEn: 'KISSATEN · EGG SAND',
+        tagZh: '昭和吃茶 · 厚蛋烧',
+        nameEn: 'Osaka-Style Okonomiyaki',
+        nameZh: '大阪烧（御好烧）',
+        descEn: 'A savory Osaka-style pancake finished with sauce, mayonnaise, seaweed and bonito flakes.',
+        descZh: '大阪风御好烧配酱汁、蛋黄酱、海苔与木鱼花，突出大阪的地方味觉文化。',
+        img: 'https://www.celebritycruises.com/blog/content/uploads/2025/01/osaka-food-okonomiyaki.jpg',
+      }
+    ],
+    stays: [],
+    experiences: [
+      {
+        tagEn: 'CURATION LAB · FINAL EDIT',
+        tagZh: '策展工作坊 · 最终剪辑',
+        nameEn: 'My Japan Visual Story 10-Frame Curation Lab',
+        nameZh: '《我的日本风物志》10帧策展工作坊',
+        descEn: 'Select, sequence, color-match and caption the final ten frames for the printed zine.',
+        descZh: '导师1对1指导完成10帧排序、色调统一、图注与版式定稿。',
+        img: 'assets/u302.jpg',
+      },
+      {
+        tagEn: 'SHOWCASE DINNER · SHARE',
+        tagZh: '作品展映 · 分享',
+        nameEn: 'Final Portfolio Showcase Dinner',
+        nameZh: '最终作品展映晚宴',
+        descEn: 'Share selected frames and short reels with the group over the final dinner.',
+        descZh: '在晚宴中展示个人精选作品与短片，让旅行故事从“作品”走向“分享”。',
+        img: 'assets/ue7b.jpg',
+      }
+    ],
+  },
+  10: {
+    kickerEn: 'DAY 10 · OSAKA → CHINA',
+    kickerZh: '第10天 · 大阪 → 中国',
+    titleEn: 'The Story Comes Home',
+    titleZh: '故事带回家',
+    missionEn: 'FULL STORY DELIVERED',
+    missionZh: '完整故事交付 · 载誉而归',
+    showHotel: false,
+    foods: [
+      {
+        tagEn: 'BREAKFAST · WASHOKU',
+        tagZh: '告别早餐 · 和食',
+        nameEn: 'Traditional Japanese Breakfast Set',
+        nameZh: '日式和食早餐',
+        descEn: 'Rice, grilled fish, miso soup and seasonal side dishes to end the journey calmly.',
+        descZh: '米饭、烤鱼、味噌汤与季节小菜组成的日式早餐，为返程留出从容时间。',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/0/0e/Japanese_breakfast%2C_Tokyo%2C_Japan%2C_June_2012.jpg',
+      },
+      {
+        tagEn: 'TRAVEL SWEET · MATCHA',
+        tagZh: '旅途甜点 · 抹茶',
+        nameEn: 'KIX Travel Soba & Tempura Side',
+        nameZh: '关西机场荞麦面与天妇罗小食',
+        descEn: 'A simple warm bowl of soba with a small tempura side before boarding at KIX.',
+        descZh: '登机前在关西机场享用一碗温热荞麦面与天妇罗小食，为旅程留下最后一口日式味道。',
+        img: 'https://resq.img-ikyu.com/2024/07/6xrNpJgP-ec.jpg?auto=format&ixlib=php-3.3.1',
+      }
+    ],
+    stays: [],
+    experiences: [
+      {
+        tagEn: 'DIGITAL DELIVERY · PORTFOLIO',
+        tagZh: '数字交付 · 高清作品集',
+        nameEn: 'High-Res Digital Portfolio & Reel Export',
+        nameZh: '10帧高清数字作品集与短片云端归档',
+        descEn: 'Upload the final ten frames and receive a ready-to-share digital story package.',
+        descZh: '完成最终上传，获得可直接分享的小红书、抖音与微信作品包。',
+        img: 'assets/u97d.jpg',
+      },
+      {
+        tagEn: 'PHYSICAL TAKEAWAY · ZINE',
+        tagZh: '实体带走 · 纸质小册',
+        nameEn: 'Printed My Japan Visual Story Zine',
+        nameZh: '实体《我的日本风物志》小册子',
+        descEn: 'Your curated visual story is prepared for print and delivered after the trip.',
+        descZh: '完成回国后的实体小册子制作与寄送，让旅行在旅后继续发生。',
+        img: 'assets/ue80.jpg',
+      }
+    ],
+  }
+};
+(function initDayModal() {
+  const modal = document.getElementById('dayDetailModal');
+  if (!modal) return;
+  const dmKicker = document.getElementById('dmKicker');
+  const dmTitle = document.getElementById('dmTitle');
+  const dmMission = document.getElementById('dmMission');
+  const dmBody = document.getElementById('dmBody');
+  const dmCounter = document.getElementById('dmCounter');
+  const dmPrev = document.getElementById('dmPrev');
+  const dmNext = document.getElementById('dmNext');
+  const dmClose = document.getElementById('dmClose');
+  let activeDay = 1;
+
+  function renderDayModal(dayNum) {
+    activeDay = Number(dayNum);
+    const d = DAY_DETAILS[activeDay];
+    if (!d) return;
+    const isZh = document.documentElement.dataset.lang === 'zh';
+
+    dmKicker.textContent = isZh ? d.kickerZh : d.kickerEn;
+    dmTitle.textContent = isZh ? d.titleZh : d.titleEn;
+    dmMission.textContent = isZh ? d.missionZh : d.missionEn;
+    dmCounter.textContent = `${activeDay} / 10`;
+    dmPrev.disabled = activeDay <= 1;
+    dmNext.disabled = activeDay >= 10;
+
+    const renderCards = (items) => items.map(item => `
+      <div class="modal-media-card">
+        <img src="${item.img}" alt="${isZh ? item.nameZh : item.nameEn}" loading="lazy">
+        <div class="modal-media-info">
+          <span class="modal-tag">${isZh ? item.tagZh : item.tagEn}</span>
+          <strong>${isZh ? item.nameZh : item.nameEn}</strong>
+          <p>${isZh ? item.descZh : item.descEn}</p>
+        </div>
+      </div>
+    `).join('');
+
+    const hotelSectionNo = d.showHotel ? 2 : null;
+    const experienceSectionNo = d.showHotel ? 3 : 2;
+
+    const hotelBlock = d.showHotel ? `
+      <div class="modal-block">
+        <div class="modal-block-head">
+          <h4>${isZh ? `${String(hotelSectionNo).padStart(2,'0')} / 入住酒店实景（仅在入住首日展示）` : `${String(hotelSectionNo).padStart(2,'0')} / Check-in Hotel Showcase (First Night Only)`}</h4>
+          <span>${isZh ? d.hotelTitleZh : d.hotelTitleEn}</span>
+        </div>
+        <div class="modal-two-col">${renderCards(d.stays)}</div>
+      </div>
+    ` : '';
+
+    dmBody.innerHTML = `
+      <div class="modal-block">
+        <div class="modal-block-head">
+          <h4>${isZh ? '01 / 当日特色美食' : '01 / Daily Cuisine'}</h4>
+          <span>${isZh ? '每一天不同菜系主题' : 'NO REPEAT DISH THEME'}</span>
+        </div>
+        <div class="modal-two-col">${renderCards(d.foods)}</div>
+      </div>
+
+      ${hotelBlock}
+
+      <div class="modal-block">
+        <div class="modal-block-head">
+          <h4>${isZh ? `${String(experienceSectionNo).padStart(2,'0')} / 当日特色体验` : `${String(experienceSectionNo).padStart(2,'0')} / Daily Signature Experience`}</h4>
+          <span>${isZh ? '摄影 · 文化 · 轻运动 · 创作' : 'PHOTO · CULTURE · ACTIVE · CREATE'}</span>
+        </div>
+        <div class="modal-two-col ${d.experiences.length===1?'single-card':''}">${renderCards(d.experiences)}</div>
+      </div>
+    `;
+  }
+
+  function openDayModal(dayNum) {
+    renderDayModal(dayNum);
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeDayModal() {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.day-card[data-day]').forEach(card => {
+    card.addEventListener('click', () => openDayModal(card.dataset.day));
+    card.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openDayModal(card.dataset.day);
+      }
+    });
+  });
+
+  dmClose.addEventListener('click', closeDayModal);
+  modal.addEventListener('click', e => { if (e.target === modal) closeDayModal(); });
+  dmPrev.addEventListener('click', () => { if (activeDay > 1) renderDayModal(activeDay - 1); });
+  dmNext.addEventListener('click', () => { if (activeDay < 10) renderDayModal(activeDay + 1); });
+  document.addEventListener('keydown', e => {
+    if (!modal.classList.contains('open')) return;
+    if (e.key === 'Escape') closeDayModal();
+    if (e.key === 'ArrowLeft' && activeDay > 1) renderDayModal(activeDay - 1);
+    if (e.key === 'ArrowRight' && activeDay < 10) renderDayModal(activeDay + 1);
+  });
+
+  const langBtn = document.getElementById('langToggle');
+  if (langBtn) {
+    langBtn.addEventListener('click', () => {
+      if (modal.classList.contains('open')) renderDayModal(activeDay);
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
